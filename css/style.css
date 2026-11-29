@@ -202,6 +202,9 @@ select option{background:#101014}
 }
 @media (max-width:620px){
   .wrap{padding:0 18px}
+  .intro h1{font-size:clamp(27px,7.6vw,40px);line-height:1.08}
+  .intro h1 .hand{display:block;margin-top:2px;font-size:clamp(26px,7.2vw,38px)}
+  .eyebrow{letter-spacing:.12em;font-size:11px}
   .results{grid-template-columns:1fr}
   .intro{padding:32px 0 14px}
   .search{padding:10px}
