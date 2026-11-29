@@ -1,0 +1,11 @@
+{
+ "cities": [
+  {
+   "slug": "kursk",
+   "name": "Курск",
+   "count": 141,
+   "updated": "2026-11-29",
+   "file": "kursk.json"
+  }
+ ]
+}

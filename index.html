@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Лиды без сайта: база мест, которым нужен сайт</title>
+<meta name="description" content="Список организаций без сайта по городам: кофейни, кондитерские, пекарни, парикмахерские, мастерские. Контакты, часы, рейтинг и ссылки на Яндекс Карты.">
+<meta name="theme-color" content="#07070a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="glow glow-a"></div>
+<div class="glow glow-b"></div>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="./"><span class="logo-mark">L</span>лиды без сайта</a>
+    <nav>
+      <a href="https://github.com/ARGAMEPRO/leads" target="_blank" rel="noopener">репозиторий</a>
+      <a href="https://argamepro.github.io/portfolio/" target="_blank" rel="noopener">портфолио</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="wrap intro">
+    <p class="eyebrow">клиенты · база без сайта</p>
+    <h1>Введите город и <span class="hand">получите список</span></h1>
+    <p>Места, у которых в карточке на Яндекс Картах нет сайта: кофейни, кондитерские,
+      пекарни, парикмахерские, мастерские. С телефоном, часами работы и соцсетями.</p>
+
+    <form class="search" id="search-form">
+      <div class="search-row">
+        <label class="field">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="city" type="text" placeholder="Город, например Курск" list="city-list" autocomplete="off">
+          <datalist id="city-list"></datalist>
+        </label>
+        <select id="sort" aria-label="Сортировка">
+          <option value="reviews">Сначала с отзывами</option>
+          <option value="rating">Сначала с рейтингом</option>
+          <option value="name">По названию</option>
+          <option value="category">По категории</option>
+        </select>
+        <button class="btn btn-main" type="submit">Показать</button>
+      </div>
+      <p class="hint">Данные из карточек Яндекс Карт: <b>сайт, телефон, часы, соцсети, рейтинг</b>.
+        База собирается парсером и обновляется запуском скрипта.</p>
+    </form>
+
+    <div class="status" id="status"><span class="spinner"></span><span id="status-text">Загружаю базу…</span></div>
+    <div class="error" id="error"></div>
+
+    <div class="stats" id="stats" hidden>
+      <div class="stat"><b id="s-total">0</b><span>мест без сайта</span></div>
+      <div class="stat"><b id="s-phone">0</b><span>с телефоном</span></div>
+      <div class="stat"><b id="s-social">0</b><span>с соцсетями</span></div>
+      <div class="stat"><b id="s-cats">0</b><span>категорий</span></div>
+    </div>
+
+    <div class="filters" id="filters"></div>
+    <div class="results" id="results"></div>
+    <div class="more" id="more-wrap" hidden><button class="btn btn-ghost" id="more">Показать ещё</button></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>данные: Яндекс Карты, карточки организаций</span>
+    <span><a href="https://argamepro.github.io/portfolio/" target="_blank" rel="noopener">Арсений, веб-разработчик</a></span>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
