@@ -56,14 +56,21 @@
     <div class="error" id="error"></div>
 
     <div class="stats" id="stats" hidden>
-      <div class="stat"><b id="s-total">0</b><span>мест без сайта</span></div>
+      <div class="stat"><b id="s-total">0</b><span>всего мест</span></div>
+      <div class="stat"><b id="s-nosite">0</b><span>без сайта</span></div>
       <div class="stat"><b id="s-phone">0</b><span>с телефоном</span></div>
-      <div class="stat"><b id="s-social">0</b><span>с соцсетями</span></div>
       <div class="stat"><b id="s-sent">0</b><span>отправлено</span></div>
     </div>
 
+    <div class="toolbar">
+      <label class="field field-sm">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="text" placeholder="Поиск по названию или адресу" autocomplete="off">
+      </label>
+      <div class="filters filters-site" id="site-filters"></div>
+      <div class="filters filters-status" id="status-filters"></div>
+    </div>
     <div class="filters" id="filters"></div>
-    <div class="filters filters-status" id="status-filters"></div>
     <div class="results" id="results"></div>
     <div class="more" id="more-wrap" hidden><button class="btn btn-ghost" id="more">Показать ещё</button></div>
   </section>

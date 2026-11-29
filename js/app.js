@@ -4,7 +4,7 @@
 
   var PAGE = 45;
   var DATA = 'data/';
-  var state = { items: [], shown: PAGE, cat: 'all', city: '', manifest: [], filter: 'all' };
+  var state = { items: [], shown: PAGE, cat: 'all', city: '', manifest: [], filter: 'all', site: 'all', query: '' };
   var SENT_KEY = 'leads:sent';
 
   function readSent() {
@@ -62,8 +62,12 @@
 
   /* ---------- фильтрация и сортировка ---------- */
   function visible() {
+    var q = state.query.toLowerCase();
     var list = state.items.filter(function (x) {
       if (state.cat !== 'all' && (x.categories || []).indexOf(state.cat) === -1) return false;
+      if (state.site === 'no' && x.has_site) return false;
+      if (state.site === 'yes' && !x.has_site) return false;
+      if (q && (x.name + ' ' + (x.address || '')).toLowerCase().indexOf(q) === -1) return false;
       if (state.filter === 'unsent') return !isSent(x);
       if (state.filter === 'sent') return isSent(x);
       return true;
@@ -121,13 +125,15 @@
     }).join('');
 
     var done = isSent(x) ? ' on' : '';
+    var site = x.has_site ? ' lead-site' : '';
 
-    return '<article class="lead' + done + '" data-id="' + esc(x.id) + '">' +
-      '<div class="lead-top"><h3>' + esc(x.name) + '</h3><span class="tag">нет сайта</span></div>' +
+    return '<article class="lead' + done + site + '" data-id="' + esc(x.id) + '">' +
+      '<div class="lead-top"><h3>' + esc(x.name) + '</h3><span class="tag' + (x.has_site ? ' tag-site' : '') + '">' + (x.has_site ? 'сайт есть' : 'нет сайта') + '</span></div>' +
       '<div class="lead-meta"><span class="cat">' + esc((x.categories || [])[0] || '') + '</span>' + rating + '</div>' +
       '<div class="rows">' + rows.join('') + '</div>' +
       (contacts ? '<div class="contacts">' + contacts + '</div>' : '') +
-      '<div class="lead-links"><a href="' + esc(x.yandex) + '" target="_blank" rel="noopener">Яндекс Карты</a>' +
+      '<div class="lead-links">' + (x.site ? '<a href="' + esc(x.site) + '" target="_blank" rel="noopener">Сайт</a>' : '') +
+      '<a href="' + esc(x.yandex) + '" target="_blank" rel="noopener">Яндекс Карты</a>' +
       '<a href="https://yandex.ru/maps/?text=' + encodeURIComponent(x.name + ' ' + (x.address || '')) + '" target="_blank" rel="noopener">Маршрут</a>' +
       '<button class="send' + done + '" data-send="' + esc(x.id) + '">' + (isSent(x) ? 'отправлено' : 'отметить отправленным') + '</button></div>' +
       '</article>';
@@ -140,8 +146,9 @@
 
     el('stats').hidden = false;
     el('s-total').textContent = state.items.length;
+    var noSite = el('s-nosite') || el('s-social');
+    if (noSite) noSite.textContent = state.items.filter(function (x) { return !x.has_site; }).length;
     el('s-phone').textContent = state.items.filter(function (x) { return x.phones && x.phones.length; }).length;
-    el('s-social').textContent = state.items.filter(function (x) { return x.contacts && x.contacts.length; }).length;
     var sentEl = el('s-sent') || el('s-cats');
     if (sentEl) sentEl.textContent = state.items.filter(isSent).length;
 
@@ -168,6 +175,13 @@
       html += '<button class="chip" data-cat="' + esc(c) + '">' + esc(c) + ' <i>' + counts[c] + '</i></button>';
     });
     html += '<button class="chip chip-csv" id="csv">Скачать CSV</button>';
+
+    var sites = '<button class="chip on" data-site="all">все</button>' +
+      '<button class="chip" data-site="no">без сайта <i>' + state.items.filter(function (x) { return !x.has_site; }).length + '</i></button>' +
+      '<button class="chip" data-site="yes">с сайтом <i>' + state.items.filter(function (x) { return x.has_site; }).length + '</i></button>';
+    var siteBox = el('site-filters');
+    if (siteBox) siteBox.innerHTML = sites;
+    state.site = 'all';
 
     var status = '<button class="chip" data-filter="all">все</button>' +
       '<button class="chip on" data-filter="unsent">не отправлено <i>' + state.items.filter(function (x) { return !isSent(x); }).length + '</i></button>' +
@@ -222,9 +236,7 @@
 
     fetchJson(DATA + city.file).then(function (data) {
       state.city = data.city;
-      state.items = (data.items || []).filter(function (x) {
-        return !(x.sites && x.sites.length) && !x.site;
-      });
+      state.items = data.items || [];
       state.shown = PAGE;
       el('city').value = data.city;
       setStatus('');
@@ -268,6 +280,24 @@
     var name = (el('city').value || '').trim();
     if (!name) { showError('Введите город.'); return; }
     loadCity(name);
+  });
+
+  el('q').addEventListener('input', function () {
+    state.query = el('q').value.trim();
+    state.shown = PAGE;
+    render();
+  });
+
+  var siteBox2 = el('site-filters');
+  if (siteBox2) siteBox2.addEventListener('click', function (ev) {
+    var chip = ev.target.closest('.chip');
+    if (!chip) return;
+    state.site = chip.dataset.site;
+    state.shown = PAGE;
+    [].forEach.call(siteBox2.querySelectorAll('.chip'), function (c) {
+      c.classList.toggle('on', c === chip);
+    });
+    render();
   });
 
   el('sort').addEventListener('change', function () {

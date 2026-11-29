@@ -221,11 +221,18 @@ def main():
     ap.add_argument("--city-name", default="Курск", help="название города для интерфейса")
     ap.add_argument("--city-slug", default="kursk", help="имя файла с данными, латиницей")
     ap.add_argument("--queries", nargs="*", default=DEFAULT_QUERIES)
+    ap.add_argument("--queries-file", default="", help="файл со списком запросов, по одному в строке")
     ap.add_argument("--limit", type=int, default=120, help="сколько карточек максимум проверить")
     ap.add_argument("--delay", type=float, default=1.4, help="пауза между запросами, сек")
     ap.add_argument("--refresh", action="store_true", help="не использовать кэш карточек")
-    ap.add_argument("--with-site", action="store_true", help="оставить и те, у кого сайт есть")
+    ap.add_argument("--with-site", action="store_true", help="устарело, сайты сохраняются всегда")
+    ap.add_argument("--only-no-site", action="store_true", help="в файл писать только организации без сайта")
     args = ap.parse_args()
+
+    if args.queries_file:
+        with open(args.queries_file, encoding="utf-8") as fh:
+            extra = [line.strip() for line in fh if line.strip() and not line.startswith("#")]
+        args.queries = extra
 
     os.makedirs(CACHE, exist_ok=True)
 
@@ -251,13 +258,16 @@ def main():
     leads = []
     checked = 0
     for org in found:
-        if checked >= args.limit:
-            break
         if org.get("urls"):
             org["has_site"] = True
-            org["site"] = org["urls"][0]
-            if not org.get("hours"):
-                org["hours"] = ""
+            org["site"] = org["urls"][0] or ""
+            org.setdefault("sites", [org["site"]])
+            if args.only_no_site:
+                continue
+            leads.append(org)
+            continue
+
+        if checked >= args.limit:
             continue
 
         cache_file = os.path.join(CACHE, f"{org['id']}.html")
@@ -286,11 +296,19 @@ def main():
             continue
 
         log(f"  {checked}. {org['name']:<28} сайт: {'да' if org['has_site'] else 'нет'}")
-        if org["has_site"] and not args.with_site:
+        if org["has_site"] and args.only_no_site:
             continue
         org["yandex"] = org_url(org["id"])
         leads.append(org)
 
+    # одна организация могла прийти из нескольких запросов с разными id
+    unique = {}
+    for lead in leads:
+        key = (lead.get("name", "").strip().lower(), (lead.get("address") or "").strip().lower())
+        prev = unique.get(key)
+        if prev is None or (lead.get("reviews") or 0) > (prev.get("reviews") or 0):
+            unique[key] = lead
+    leads = list(unique.values())
     leads.sort(key=lambda x: (-x["reviews"], -x["rating"]))
 
     # нормализуем контакты: тип -> человеческая подпись
@@ -312,6 +330,8 @@ def main():
         lead["yandex"] = org_url(lead["id"])
         lead["categories"] = lead.get("categories", [])[:3]
         lead["email"] = (lead.get("emails") or [""])[0] if lead.get("emails") else ""
+        lead["has_site"] = bool(lead.get("has_site"))
+        lead["site"] = lead.get("site") or ""
 
     payload = {"city": args.city_name, "slug": args.city_slug,
                "updated": time.strftime("%Y-%m-%d"), "count": len(leads), "items": leads}
