@@ -142,7 +142,8 @@
     el('s-total').textContent = state.items.length;
     el('s-phone').textContent = state.items.filter(function (x) { return x.phones && x.phones.length; }).length;
     el('s-social').textContent = state.items.filter(function (x) { return x.contacts && x.contacts.length; }).length;
-    el('s-sent').textContent = state.items.filter(isSent).length;
+    var sentEl = el('s-sent') || el('s-cats');
+    if (sentEl) sentEl.textContent = state.items.filter(isSent).length;
 
     if (!list.length) {
       box.innerHTML = '<div class="empty">Ничего не нашлось. Смените категорию.</div>';
@@ -173,7 +174,8 @@
       '<button class="chip" data-filter="sent">отправлено <i>' + state.items.filter(isSent).length + '</i></button>';
 
     el('filters').innerHTML = html;
-    el('status-filters').innerHTML = status;
+    var sf = el('status-filters');
+    if (sf) sf.innerHTML = status;
     state.cat = 'all';
     state.filter = 'unsent';
   }
@@ -285,7 +287,8 @@
     render();
   });
 
-  el('status-filters').addEventListener('click', function (ev) {
+  var statusBox = el('status-filters');
+  if (statusBox) statusBox.addEventListener('click', function (ev) {
     var chip = ev.target.closest('.chip');
     if (!chip) return;
     state.filter = chip.dataset.filter;
@@ -307,9 +310,11 @@
     card.classList.toggle('on', now);
     btn.classList.toggle('on', now);
     btn.textContent = now ? 'отправлено' : 'отметить отправленным';
-    el('s-sent').textContent = state.items.filter(isSent).length;
-    var unsentChip = el('status-filters').querySelector('[data-filter="unsent"] i');
-    var sentChip = el('status-filters').querySelector('[data-filter="sent"] i');
+    var sentEl = el('s-sent') || el('s-cats');
+    if (sentEl) sentEl.textContent = state.items.filter(isSent).length;
+    var sf = el('status-filters');
+    var unsentChip = sf && sf.querySelector('[data-filter="unsent"] i');
+    var sentChip = sf && sf.querySelector('[data-filter="sent"] i');
     if (unsentChip) unsentChip.textContent = state.items.filter(function (x) { return !isSent(x); }).length;
     if (sentChip) sentChip.textContent = state.items.filter(isSent).length;
   });
