@@ -211,3 +211,17 @@ select option{background:#101014}
   .top nav{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* статус отправки */
+.filters-status{margin-top:0}
+.lead{margin-top:0}
+.lead.on{border-color:rgba(150,220,170,.28);background:rgba(150,220,170,.05)}
+.lead.on .tag{border-color:rgba(150,220,170,.25);color:#bfeccd;background:rgba(120,220,150,.07)}
+.send{
+  font:inherit;font-size:12px;cursor:pointer;margin-left:auto;
+  border:1px dashed rgba(255,255,255,.18);background:transparent;color:var(--muted);
+  border-radius:999px;padding:6px 12px;transition:color .18s,border-color .18s,background .18s;
+}
+.send:hover{color:var(--tx);border-color:rgba(255,255,255,.34)}
+.send.on{color:#bfeccd;border:1px solid rgba(150,220,170,.4);background:rgba(120,220,150,.1)}
+.send.on:hover{background:rgba(120,220,150,.06)}

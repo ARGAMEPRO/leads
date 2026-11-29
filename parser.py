@@ -191,6 +191,15 @@ def collect_from_search(text, city_slug, query):
 
 def collect_card(text, org):
     """Проверяет карточку организации: есть ли в ней ссылка на сайт."""
+    emails = re.findall(r'mailto:([^"?\'&]+)', text)
+    emails += re.findall(r'itemProp="email"[^>]*>([^<]+)<', text)
+    clean = []
+    for e in emails:
+        e = e.strip().lower()
+        if "@" in e and e not in clean and "yandex" not in e:
+            clean.append(e)
+    org["emails"] = clean
+
     site_links = re.findall(r'business-urls-view__link"\s+href="([^"]+)"', text)
     site_links = [u.replace("&amp;", "&") for u in site_links if u]
     org["sites"] = site_links
@@ -302,6 +311,7 @@ def main():
         lead["contacts"] = contacts
         lead["yandex"] = org_url(lead["id"])
         lead["categories"] = lead.get("categories", [])[:3]
+        lead["email"] = (lead.get("emails") or [""])[0] if lead.get("emails") else ""
 
     payload = {"city": args.city_name, "slug": args.city_slug,
                "updated": time.strftime("%Y-%m-%d"), "count": len(leads), "items": leads}

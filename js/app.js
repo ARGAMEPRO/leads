@@ -4,7 +4,18 @@
 
   var PAGE = 45;
   var DATA = 'data/';
-  var state = { items: [], shown: PAGE, cat: 'all', city: '', manifest: [] };
+  var state = { items: [], shown: PAGE, cat: 'all', city: '', manifest: [], filter: 'all' };
+  var SENT_KEY = 'leads:sent';
+
+  function readSent() {
+    try { return JSON.parse(localStorage.getItem(SENT_KEY) || '{}') || {}; } catch (e) { return {}; }
+  }
+  function writeSent(map) {
+    try { localStorage.setItem(SENT_KEY, JSON.stringify(map)); } catch (e) { /* ignore */ }
+  }
+  var sent = readSent();
+
+  function isSent(x) { return !!sent[x.id]; }
 
   var el = function (id) { return document.getElementById(id); };
 
@@ -52,8 +63,10 @@
   /* ---------- фильтрация и сортировка ---------- */
   function visible() {
     var list = state.items.filter(function (x) {
-      if (state.cat === 'all') return true;
-      return (x.categories || []).indexOf(state.cat) !== -1;
+      if (state.cat !== 'all' && (x.categories || []).indexOf(state.cat) === -1) return false;
+      if (state.filter === 'unsent') return !isSent(x);
+      if (state.filter === 'sent') return isSent(x);
+      return true;
     });
     var sort = el('sort').value;
     list.sort(function (a, b) {
@@ -99,17 +112,24 @@
         (x.reviews || 0) + ' ' + plural(x.reviews || 0, ['отзыв', 'отзыва', 'отзывов']) + '</span>';
     }
 
+    if (x.email) {
+      rows.push('<div class="row"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg><a href="mailto:' + esc(x.email) + '">' + esc(x.email) + '</a></div>');
+    }
+
     var contacts = (x.contacts || []).map(function (c) {
       return '<a class="contact contact-' + esc(c.type) + '" href="' + esc(c.url) + '" target="_blank" rel="noopener" title="' + esc(c.title || c.label) + '">' + esc(c.label) + '</a>';
     }).join('');
 
-    return '<article class="lead">' +
+    var done = isSent(x) ? ' on' : '';
+
+    return '<article class="lead' + done + '" data-id="' + esc(x.id) + '">' +
       '<div class="lead-top"><h3>' + esc(x.name) + '</h3><span class="tag">нет сайта</span></div>' +
       '<div class="lead-meta"><span class="cat">' + esc((x.categories || [])[0] || '') + '</span>' + rating + '</div>' +
       '<div class="rows">' + rows.join('') + '</div>' +
       (contacts ? '<div class="contacts">' + contacts + '</div>' : '') +
       '<div class="lead-links"><a href="' + esc(x.yandex) + '" target="_blank" rel="noopener">Яндекс Карты</a>' +
-      '<a href="https://yandex.ru/maps/?text=' + encodeURIComponent(x.name + ' ' + (x.address || '')) + '" target="_blank" rel="noopener">Маршрут</a></div>' +
+      '<a href="https://yandex.ru/maps/?text=' + encodeURIComponent(x.name + ' ' + (x.address || '')) + '" target="_blank" rel="noopener">Маршрут</a>' +
+      '<button class="send' + done + '" data-send="' + esc(x.id) + '">' + (isSent(x) ? 'отправлено' : 'отметить отправленным') + '</button></div>' +
       '</article>';
   }
 
@@ -122,7 +142,7 @@
     el('s-total').textContent = state.items.length;
     el('s-phone').textContent = state.items.filter(function (x) { return x.phones && x.phones.length; }).length;
     el('s-social').textContent = state.items.filter(function (x) { return x.contacts && x.contacts.length; }).length;
-    el('s-cats').textContent = new Set(state.items.map(function (x) { return (x.categories || [])[0]; })).size;
+    el('s-sent').textContent = state.items.filter(isSent).length;
 
     if (!list.length) {
       box.innerHTML = '<div class="empty">Ничего не нашлось. Смените категорию.</div>';
@@ -147,22 +167,31 @@
       html += '<button class="chip" data-cat="' + esc(c) + '">' + esc(c) + ' <i>' + counts[c] + '</i></button>';
     });
     html += '<button class="chip chip-csv" id="csv">Скачать CSV</button>';
+
+    var status = '<button class="chip" data-filter="all">все</button>' +
+      '<button class="chip on" data-filter="unsent">не отправлено <i>' + state.items.filter(function (x) { return !isSent(x); }).length + '</i></button>' +
+      '<button class="chip" data-filter="sent">отправлено <i>' + state.items.filter(isSent).length + '</i></button>';
+
     el('filters').innerHTML = html;
+    el('status-filters').innerHTML = status;
     state.cat = 'all';
+    state.filter = 'unsent';
   }
 
   function downloadCsv() {
-    var rows = [['Название', 'Категория', 'Адрес', 'Телефон', 'Часы', 'Рейтинг', 'Отзывов', 'Соцсети', 'Яндекс Карты']];
+    var rows = [['Название', 'Категория', 'Адрес', 'Телефон', 'Почта', 'Часы', 'Рейтинг', 'Отзывов', 'Соцсети', 'Отправлено', 'Яндекс Карты']];
     visible().forEach(function (x) {
       rows.push([
         x.name,
         (x.categories || []).join(' / '),
         x.address,
         (x.phones || []).join(', '),
+        x.email || '',
         x.hours,
         x.rating,
         x.reviews,
         (x.contacts || []).map(function (c) { return c.label + ': ' + c.url; }).join(' | '),
+        isSent(x) ? 'да' : 'нет',
         x.yandex
       ]);
     });
@@ -251,9 +280,38 @@
     state.cat = chip.dataset.cat;
     state.shown = PAGE;
     [].forEach.call(el('filters').querySelectorAll('.chip'), function (c) {
+      if (c.dataset.cat) c.classList.toggle('on', c === chip);
+    });
+    render();
+  });
+
+  el('status-filters').addEventListener('click', function (ev) {
+    var chip = ev.target.closest('.chip');
+    if (!chip) return;
+    state.filter = chip.dataset.filter;
+    state.shown = PAGE;
+    [].forEach.call(el('status-filters').querySelectorAll('.chip'), function (c) {
       c.classList.toggle('on', c === chip);
     });
     render();
+  });
+
+  el('results').addEventListener('click', function (ev) {
+    var btn = ev.target.closest('[data-send]');
+    if (!btn) return;
+    var id = btn.dataset.send;
+    if (sent[id]) { delete sent[id]; } else { sent[id] = Date.now(); }
+    writeSent(sent);
+    var card = btn.closest('.lead');
+    var now = isSent({ id: id });
+    card.classList.toggle('on', now);
+    btn.classList.toggle('on', now);
+    btn.textContent = now ? 'отправлено' : 'отметить отправленным';
+    el('s-sent').textContent = state.items.filter(isSent).length;
+    var unsentChip = el('status-filters').querySelector('[data-filter="unsent"] i');
+    var sentChip = el('status-filters').querySelector('[data-filter="sent"] i');
+    if (unsentChip) unsentChip.textContent = state.items.filter(function (x) { return !isSent(x); }).length;
+    if (sentChip) sentChip.textContent = state.items.filter(isSent).length;
   });
 
   el('more').addEventListener('click', function () {

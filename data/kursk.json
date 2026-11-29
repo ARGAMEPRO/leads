@@ -27,11 +27,13 @@
    ],
    "query": "кафе",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/204850643241/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "160514208869",
@@ -69,6 +71,7 @@
    ],
    "query": "кафе",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -86,7 +89,8 @@
      "url": "https://vk.ru/visota_kursk",
      "title": "vk.ru/visota_kursk"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "32229479104",
@@ -117,6 +121,7 @@
    ],
    "query": "кафе",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -128,7 +133,8 @@
      "url": "https://vk.ru/culture_kursk",
      "title": "vk.ru/culture_kursk"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "1072845083",
@@ -153,11 +159,13 @@
    ],
    "query": "стоматология",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1072845083/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "50462884924",
@@ -193,6 +201,7 @@
    ],
    "query": "кафе",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -210,7 +219,8 @@
      "url": "https://vk.ru/club216832754",
      "title": "vk.ru/club216832754"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "174985138070",
@@ -253,6 +263,7 @@
    ],
    "query": "маникюр",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -276,7 +287,8 @@
      "url": "https://vk.ru/club30574590",
      "title": "vk.ru/club30574590"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "202438701977",
@@ -310,6 +322,7 @@
    ],
    "query": "детский центр",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -321,7 +334,8 @@
      "url": "http://vk.ru/legodom46",
      "title": "vk.ru/legodom46"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "158463486581",
@@ -363,8 +377,9 @@
     36.186881,
     51.743479
    ],
-   "query": "цветочные",
+   "query": "кофейни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -388,7 +403,8 @@
      "url": "https://vk.ru/bloom_bar_flowers",
      "title": "vk.ru/bloom_bar_flowers"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "177994711354",
@@ -422,6 +438,7 @@
    ],
    "query": "кофейни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -433,7 +450,8 @@
      "url": "https://t.me/KANELOKURSK",
      "title": "@KANELOKURSK"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "161360700032",
@@ -480,6 +498,7 @@
    ],
    "query": "цветочные",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -509,7 +528,8 @@
      "url": "https://vk.ru/club45975261",
      "title": "vk.ru/club45975261"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "121228868655",
@@ -547,6 +567,7 @@
    ],
    "query": "ателье",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -564,7 +585,39 @@
      "url": "https://vk.ru/atelier_kursk",
      "title": "vk.ru/atelier_kursk"
     }
-   ]
+   ],
+   "email": ""
+  },
+  {
+   "id": "133914798452",
+   "name": "Рэд стоун",
+   "address": "Верхняя Луговая ул., 32",
+   "fullAddress": "Курск, Верхняя Луговая улица, 32",
+   "categories": [
+    "Ресторан"
+   ],
+   "phones": [
+    "+7 (909) 236-57-97"
+   ],
+   "rating": 4.9,
+   "reviews": 258,
+   "ratings": 644,
+   "hours": "чт 17:00–00:00, пт,сб 17:00–01:00, вс 17:00–00:00",
+   "socials": [],
+   "urls": [],
+   "coords": [
+    36.180198,
+    51.731278
+   ],
+   "query": "кафе",
+   "city": "8/kursk",
+   "emails": [],
+   "sites": [],
+   "has_site": false,
+   "site": "",
+   "yandex": "https://yandex.ru/maps/org/133914798452/",
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "1135140256",
@@ -596,6 +649,7 @@
    ],
    "query": "стоматология",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -607,7 +661,8 @@
      "url": "https://vk.ru/3dstom46",
      "title": "vk.ru/3dstom46"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "124855016720",
@@ -644,6 +699,7 @@
    ],
    "query": "парикмахерские",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -661,7 +717,8 @@
      "url": "https://vk.ru/studia_18",
      "title": "vk.ru/studia_18"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "238507361190",
@@ -704,6 +761,7 @@
    ],
    "query": "кофейни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -727,7 +785,8 @@
      "url": "https://vk.ru/annabakeryclub",
      "title": "vk.ru/annabakeryclub"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "149009493526",
@@ -770,6 +829,7 @@
    ],
    "query": "парикмахерские",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -793,7 +853,8 @@
      "url": "https://vk.ru/pink_beach_kursk",
      "title": "vk.ru/pink_beach_kursk"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "47425653744",
@@ -830,6 +891,7 @@
    ],
    "query": "барбершоп",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -847,50 +909,8 @@
      "url": "https://vk.ru/barbershop_romanov",
      "title": "vk.ru/barbershop_romanov"
     }
-   ]
-  },
-  {
-   "id": "80858941466",
-   "name": "Автосервис 777",
-   "address": "Сумская ул., 60А",
-   "fullAddress": "Курск, Сумская улица, 60А",
-   "categories": [
-    "Автосервис, автотехцентр",
-    "шиномонтаж"
    ],
-   "phones": [
-    "+7 (930) 855-27-77"
-   ],
-   "rating": 4.4,
-   "reviews": 203,
-   "ratings": 361,
-   "hours": "ежедневно, 10:00–18:00",
-   "socials": [
-    {
-     "type": "vkontakte",
-     "url": "https://vk.ru/autoservice777kursk",
-     "title": "vk.ru/autoservice777kursk"
-    }
-   ],
-   "urls": [],
-   "coords": [
-    36.134287,
-    51.712532
-   ],
-   "query": "автосервис",
-   "city": "8/kursk",
-   "sites": [],
-   "has_site": false,
-   "site": "",
-   "yandex": "https://yandex.ru/maps/org/80858941466/",
-   "contacts": [
-    {
-     "type": "vkontakte",
-     "label": "ВКонтакте",
-     "url": "https://vk.ru/autoservice777kursk",
-     "title": "vk.ru/autoservice777kursk"
-    }
-   ]
+   "email": ""
   },
   {
    "id": "20614935000",
@@ -923,6 +943,7 @@
    ],
    "query": "кофейни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -934,7 +955,8 @@
      "url": "https://vk.ru/binzcoffeeshop",
      "title": "vk.ru/binzcoffeeshop"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "230460454457",
@@ -966,6 +988,7 @@
    ],
    "query": "кофейни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -977,7 +1000,8 @@
      "url": "https://vk.ru/torto_therapy",
      "title": "vk.ru/torto_therapy"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "137915423783",
@@ -1009,6 +1033,7 @@
    ],
    "query": "цветочные",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -1020,7 +1045,8 @@
      "url": "https://t.me/flowingobot",
      "title": "@flowingobot"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "77702285931",
@@ -1056,6 +1082,7 @@
    ],
    "query": "автосервис",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -1073,7 +1100,8 @@
      "url": "https://t.me/89606909136",
      "title": "@89606909136"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "11225313990",
@@ -1108,8 +1136,9 @@
     36.193937,
     51.734374
    ],
-   "query": "кондитерские",
+   "query": "кофейни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -1127,7 +1156,8 @@
      "url": "https://vk.ru/tortiki_geli",
      "title": "vk.ru/tortiki_geli"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "104298978397",
@@ -1160,6 +1190,7 @@
    ],
    "query": "барбершоп",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -1171,7 +1202,8 @@
      "url": "https://vk.ru/nothaircut",
      "title": "vk.ru/nothaircut"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "1251334175",
@@ -1214,6 +1246,7 @@
    ],
    "query": "автосервис",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -1237,73 +1270,8 @@
      "url": "https://vk.ru/club15732308",
      "title": "vk.ru/club15732308"
     }
-   ]
-  },
-  {
-   "id": "242790422790",
-   "name": "РемЛига",
-   "address": "ул. Карла Маркса, 131",
-   "fullAddress": "Курск, улица Карла Маркса, 131",
-   "categories": [
-    "Автосервис, автотехцентр",
-    "шиномонтаж",
-    "магазин автозапчастей и автотоваров"
    ],
-   "phones": [
-    "+7 (951) 333-30-50"
-   ],
-   "rating": 4.5,
-   "reviews": 167,
-   "ratings": 363,
-   "hours": "ежедневно, 09:00–18:00",
-   "socials": [
-    {
-     "type": "whatsapp",
-     "url": "https://wa.me/79513333050?text=%D0%9E%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5+%D0%B8%D0%B7+%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81+%D0%9A%D0%B0%D1%80%D1%82%0A%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%9C%D0%B5%D0%BD%D1%8F+%D0%B7%D0%B0%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE+%D0%B2%D0%B0%D1%88%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
-     "title": "+79513333050"
-    },
-    {
-     "type": "vkontakte",
-     "url": "https://vk.ru/remliga",
-     "title": "vk.ru/remliga"
-    },
-    {
-     "type": "vkontakte",
-     "url": "https://vk.ru/avtoservis_remliga",
-     "title": "vk.ru/avtoservis_remliga"
-    }
-   ],
-   "urls": [],
-   "coords": [
-    36.162877,
-    51.801873
-   ],
-   "query": "автосервис",
-   "city": "8/kursk",
-   "sites": [],
-   "has_site": false,
-   "site": "",
-   "yandex": "https://yandex.ru/maps/org/242790422790/",
-   "contacts": [
-    {
-     "type": "whatsapp",
-     "label": "WhatsApp",
-     "url": "https://wa.me/79513333050?text=%D0%9E%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5+%D0%B8%D0%B7+%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81+%D0%9A%D0%B0%D1%80%D1%82%0A%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%9C%D0%B5%D0%BD%D1%8F+%D0%B7%D0%B0%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE+%D0%B2%D0%B0%D1%88%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
-     "title": "+79513333050"
-    },
-    {
-     "type": "vkontakte",
-     "label": "ВКонтакте",
-     "url": "https://vk.ru/remliga",
-     "title": "vk.ru/remliga"
-    },
-    {
-     "type": "vkontakte",
-     "label": "ВКонтакте",
-     "url": "https://vk.ru/avtoservis_remliga",
-     "title": "vk.ru/avtoservis_remliga"
-    }
-   ]
+   "email": ""
   },
   {
    "id": "36102768148",
@@ -1346,6 +1314,7 @@
    ],
    "query": "парикмахерские",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -1369,7 +1338,8 @@
      "url": "https://t.me/barberVikingKursk",
      "title": "@barberVikingKursk"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "1682718431",
@@ -1392,11 +1362,13 @@
    ],
    "query": "пекарни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1682718431/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "198075708799",
@@ -1426,6 +1398,7 @@
    ],
    "query": "кофейни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -1437,7 +1410,8 @@
      "url": "https://t.me/Kometa_coffee_askbot",
      "title": "@Kometa_coffee_askbot"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "166707339894",
@@ -1475,6 +1449,7 @@
    ],
    "query": "парикмахерские",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -1492,7 +1467,64 @@
      "url": "https://vk.ru/ZIFFISTUDIO",
      "title": "vk.ru/ZIFFISTUDIO"
     }
-   ]
+   ],
+   "email": ""
+  },
+  {
+   "id": "151498567901",
+   "name": "Барбер № 1",
+   "address": "просп. Анатолия Дериглазова, 121",
+   "fullAddress": "Курск, проспект Анатолия Дериглазова, 121",
+   "categories": [
+    "Барбершоп",
+    "парикмахерская"
+   ],
+   "phones": [
+    "+7 (950) 879-07-07"
+   ],
+   "rating": 4.9,
+   "reviews": 137,
+   "ratings": 248,
+   "hours": "ежедневно, 10:00–20:00",
+   "socials": [
+    {
+     "type": "whatsapp",
+     "url": "https://wa.me/79508790707?text=%D0%9E%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5+%D0%B8%D0%B7+%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81+%D0%9A%D0%B0%D1%80%D1%82%0A%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%9C%D0%B5%D0%BD%D1%8F+%D0%B7%D0%B0%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE+%D0%B2%D0%B0%D1%88%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
+     "title": "+79508790707"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.ru/club231976496",
+     "title": "vk.ru/club231976496"
+    }
+   ],
+   "urls": [],
+   "coords": [
+    36.169499,
+    51.810371
+   ],
+   "query": "барбершоп",
+   "city": "8/kursk",
+   "emails": [],
+   "sites": [],
+   "has_site": false,
+   "site": "",
+   "yandex": "https://yandex.ru/maps/org/151498567901/",
+   "contacts": [
+    {
+     "type": "whatsapp",
+     "label": "WhatsApp",
+     "url": "https://wa.me/79508790707?text=%D0%9E%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5+%D0%B8%D0%B7+%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81+%D0%9A%D0%B0%D1%80%D1%82%0A%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%9C%D0%B5%D0%BD%D1%8F+%D0%B7%D0%B0%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE+%D0%B2%D0%B0%D1%88%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
+     "title": "+79508790707"
+    },
+    {
+     "type": "vkontakte",
+     "label": "ВКонтакте",
+     "url": "https://vk.ru/club231976496",
+     "title": "vk.ru/club231976496"
+    }
+   ],
+   "email": ""
   },
   {
    "id": "148706665392",
@@ -1530,6 +1562,7 @@
    ],
    "query": "кондитерские",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -1547,7 +1580,8 @@
      "url": "https://vk.ru/lascake",
      "title": "vk.ru/lascake"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "183060175149",
@@ -1578,6 +1612,7 @@
    ],
    "query": "барбершоп",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -1589,7 +1624,54 @@
      "url": "http://vk.ru/id752511217",
      "title": "vk.ru/id752511217"
     }
-   ]
+   ],
+   "email": ""
+  },
+  {
+   "id": "25999261027",
+   "name": "Дружок",
+   "address": "Харьковская ул., 36",
+   "fullAddress": "Курск, Харьковская улица, 36",
+   "categories": [
+    "Кофейня",
+    "кофе с собой",
+    "кафе"
+   ],
+   "phones": [
+    "+7 (920) 261-68-83"
+   ],
+   "rating": 5,
+   "reviews": 126,
+   "ratings": 152,
+   "hours": "пн-пт 09:00–22:00, сб,вс 10:00–23:00",
+   "socials": [
+    {
+     "type": "vkontakte",
+     "url": "https://vk.ru/bestie_coffee_46",
+     "title": "vk.ru/bestie_coffee_46"
+    }
+   ],
+   "urls": [],
+   "coords": [
+    36.141688,
+    51.667869
+   ],
+   "query": "кофейни",
+   "city": "8/kursk",
+   "emails": [],
+   "sites": [],
+   "has_site": false,
+   "site": "",
+   "yandex": "https://yandex.ru/maps/org/25999261027/",
+   "contacts": [
+    {
+     "type": "vkontakte",
+     "label": "ВКонтакте",
+     "url": "https://vk.ru/bestie_coffee_46",
+     "title": "vk.ru/bestie_coffee_46"
+    }
+   ],
+   "email": ""
   },
   {
    "id": "20800900448",
@@ -1630,6 +1712,7 @@
    ],
    "query": "барбершоп",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -1653,7 +1736,8 @@
      "url": "https://vk.ru/fcbarbershop",
      "title": "vk.ru/fcbarbershop"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "65338336795",
@@ -1684,6 +1768,7 @@
    ],
    "query": "кофейни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -1695,7 +1780,8 @@
      "url": "https://vk.ru/bodryi.den.kursk",
      "title": "vk.ru/bodryi.den.kursk"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "1262123922",
@@ -1732,6 +1818,7 @@
    ],
    "query": "фотограф",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -1749,7 +1836,8 @@
      "url": "https://vk.ru/market-84793297",
      "title": "vk.ru/market-84793297"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "225083475160",
@@ -1778,6 +1866,7 @@
    ],
    "query": "кофейни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -1789,50 +1878,8 @@
      "url": "https://vk.ru/zerna____coffee",
      "title": "vk.ru/zerna____coffee"
     }
-   ]
-  },
-  {
-   "id": "145398677778",
-   "name": "Лето",
-   "address": "ул. 50 лет Октября, 4, корп. 2",
-   "fullAddress": "Курск, улица 50 лет Октября, 4, корп. 2",
-   "categories": [
-    "Парикмахерская"
    ],
-   "phones": [
-    "+7 (4712) 74-67-56",
-    "+7 (930) 763-67-56"
-   ],
-   "rating": 5,
-   "reviews": 116,
-   "ratings": 174,
-   "hours": "ежедневно, 10:00–20:00",
-   "socials": [
-    {
-     "type": "vkontakte",
-     "url": "https://vk.ru/letokursk",
-     "title": "vk.ru/letokursk"
-    }
-   ],
-   "urls": [],
-   "coords": [
-    36.163824,
-    51.72278
-   ],
-   "query": "парикмахерские",
-   "city": "8/kursk",
-   "sites": [],
-   "has_site": false,
-   "site": "",
-   "yandex": "https://yandex.ru/maps/org/145398677778/",
-   "contacts": [
-    {
-     "type": "vkontakte",
-     "label": "ВКонтакте",
-     "url": "https://vk.ru/letokursk",
-     "title": "vk.ru/letokursk"
-    }
-   ]
+   "email": ""
   },
   {
    "id": "96037958955",
@@ -1864,6 +1911,7 @@
    ],
    "query": "пекарни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -1875,7 +1923,8 @@
      "url": "https://vk.ru/dom_hleba",
      "title": "vk.ru/dom_hleba"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "13575390230",
@@ -1917,6 +1966,7 @@
    ],
    "query": "барбершоп",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -1940,50 +1990,8 @@
      "url": "https://vk.ru/albus.locus",
      "title": "vk.ru/albus.locus"
     }
-   ]
-  },
-  {
-   "id": "172959130078",
-   "name": "Спасибо, Шир",
-   "address": "ул. Радищева, 105",
-   "fullAddress": "Курск, улица Радищева, 105",
-   "categories": [
-    "Барбершоп",
-    "парикмахерская"
    ],
-   "phones": [
-    "+7 (993) 593-26-46"
-   ],
-   "rating": 5,
-   "reviews": 109,
-   "ratings": 199,
-   "hours": "пн,вс 10:00–20:00",
-   "socials": [
-    {
-     "type": "vkontakte",
-     "url": "https://vk.ru/spasibo_shir",
-     "title": "vk.ru/spasibo_shir"
-    }
-   ],
-   "urls": [],
-   "coords": [
-    36.190554,
-    51.747143
-   ],
-   "query": "барбершоп",
-   "city": "8/kursk",
-   "sites": [],
-   "has_site": false,
-   "site": "",
-   "yandex": "https://yandex.ru/maps/org/172959130078/",
-   "contacts": [
-    {
-     "type": "vkontakte",
-     "label": "ВКонтакте",
-     "url": "https://vk.ru/spasibo_shir",
-     "title": "vk.ru/spasibo_shir"
-    }
-   ]
+   "email": ""
   },
   {
    "id": "173487275305",
@@ -2021,6 +2029,7 @@
    ],
    "query": "парикмахерские",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -2038,7 +2047,8 @@
      "url": "https://t.me/+79102700882",
      "title": "@+79102700882"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "142072543664",
@@ -2071,6 +2081,7 @@
    ],
    "query": "парикмахерские",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -2082,7 +2093,8 @@
      "url": "https://vk.ru/yana.studio46",
      "title": "vk.ru/yana.studio46"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "1508316932",
@@ -2130,6 +2142,7 @@
    ],
    "query": "маникюр",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -2159,7 +2172,8 @@
      "url": "https://vk.ru/beauty_like_nails",
      "title": "vk.ru/beauty_like_nails"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "112795887565",
@@ -2200,6 +2214,7 @@
    ],
    "query": "барбершоп",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -2223,7 +2238,8 @@
      "url": "https://vk.ru/tolstoyroom46",
      "title": "vk.ru/tolstoyroom46"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "32705840042",
@@ -2271,6 +2287,7 @@
    ],
    "query": "маникюр",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -2300,7 +2317,8 @@
      "url": "https://max.ru/u/f9LHodD0cOLsrW4XdcvZDVHAi0-4cpfDUdYGlfjEeBf4MJGQP0VaoH1aN6Y",
      "title": "max.ru/u/f9LHodD0cOLsrW4XdcvZDVHAi0-4cpfDUdYGlfjEeBf4MJGQP0VaoH1aN6Y"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "1190118903",
@@ -2339,6 +2357,7 @@
    ],
    "query": "фотограф",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -2356,7 +2375,8 @@
      "url": "https://vk.ru/foto_raduga_kursk",
      "title": "vk.ru/foto_raduga_kursk"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "233728550530",
@@ -2402,6 +2422,7 @@
    ],
    "query": "парикмахерские",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -2431,7 +2452,8 @@
      "url": "https://vk.ru/afio_studio",
      "title": "vk.ru/afio_studio"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "168603280536",
@@ -2469,6 +2491,7 @@
    ],
    "query": "маникюр",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -2486,7 +2509,8 @@
      "url": "https://max.ru/u/f9LHodD0cOLkOBlFCXLbV0AYM7GvyiFyXyXwqoI9jhS-sK4lIKLxFC4V44w",
      "title": "max.ru/u/f9LHodD0cOLkOBlFCXLbV0AYM7GvyiFyXyXwqoI9jhS-sK4lIKLxFC4V44w"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "82047830799",
@@ -2517,6 +2541,7 @@
    ],
    "query": "пекарни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -2528,7 +2553,8 @@
      "url": "https://vk.ru/dom_hleba",
      "title": "vk.ru/dom_hleba"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "81094148950",
@@ -2571,6 +2597,7 @@
    ],
    "query": "фотограф",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -2594,7 +2621,8 @@
      "url": "https://max.ru/u/f9LHodD0cOJ1NsoN6IHc17nBVlPLHp6ep2h7-a64SuW8SyIep68POX9k3Ag",
      "title": "max.ru/u/f9LHodD0cOJ1NsoN6IHc17nBVlPLHp6ep2h7-a64SuW8SyIep68POX9k3Ag"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "125522058113",
@@ -2627,6 +2655,7 @@
    ],
    "query": "кондитерские",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -2638,7 +2667,8 @@
      "url": "https://vk.ru/konditeskaya_zvezdnyi",
      "title": "vk.ru/konditeskaya_zvezdnyi"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "88945194135",
@@ -2675,6 +2705,7 @@
    ],
    "query": "кофейни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -2692,7 +2723,8 @@
      "url": "https://vk.ru/poletcoffee.kursk",
      "title": "vk.ru/poletcoffee.kursk"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "114398799390",
@@ -2728,6 +2760,7 @@
    ],
    "query": "пекарни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -2745,7 +2778,8 @@
      "url": "https://vk.ru/tort046",
      "title": "vk.ru/tort046"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "113342763200",
@@ -2774,6 +2808,7 @@
    ],
    "query": "кофейни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -2785,7 +2820,8 @@
      "url": "https://t.me/coffee_17family",
      "title": "@coffee_17family"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "160182409209",
@@ -2833,6 +2869,7 @@
    ],
    "query": "маникюр",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -2862,7 +2899,8 @@
      "url": "https://vk.ru/greenbeautyzone",
      "title": "vk.ru/greenbeautyzone"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "139940180893",
@@ -2894,6 +2932,7 @@
    ],
    "query": "кофейни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -2905,7 +2944,8 @@
      "url": "https://vk.ru/zerna____coffee",
      "title": "vk.ru/zerna____coffee"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "1212087424",
@@ -2938,6 +2978,7 @@
    ],
    "query": "фотограф",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -2949,7 +2990,8 @@
      "url": "https://vk.ru/smileybirds",
      "title": "vk.ru/smileybirds"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "46978907994",
@@ -2982,6 +3024,7 @@
    ],
    "query": "фотограф",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -2993,7 +3036,8 @@
      "url": "https://vk.ru/fotopechatvoronezh",
      "title": "vk.ru/fotopechatvoronezh"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "1072694414",
@@ -3020,11 +3064,13 @@
    ],
    "query": "фотограф",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1072694414/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "30662574640",
@@ -3073,6 +3119,7 @@
    ],
    "query": "детский центр",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -3102,124 +3149,8 @@
      "url": "https://t.me/89100226303",
      "title": "@89100226303"
     }
-   ]
-  },
-  {
-   "id": "190744510752",
-   "name": "Швейное волшебство",
-   "address": "просп. Анатолия Дериглазова, 107",
-   "fullAddress": "Курск, проспект Анатолия Дериглазова, 107",
-   "categories": [
-    "Ремонт одежды",
-    "ателье по пошиву одежды",
-    "швейная фурнитура"
    ],
-   "phones": [
-    "+7 (951) 333-48-46",
-    "+7 (951) 314-89-04"
-   ],
-   "rating": 5,
-   "reviews": 69,
-   "ratings": 80,
-   "hours": "пн-пт 10:00–19:00, сб 10:00–16:00",
-   "socials": [
-    {
-     "type": "vkontakte",
-     "url": "https://vk.ru/public221032176",
-     "title": "vk.ru/public221032176"
-    }
-   ],
-   "urls": [],
-   "coords": [
-    36.169399,
-    51.812311
-   ],
-   "query": "ателье",
-   "city": "8/kursk",
-   "sites": [],
-   "has_site": false,
-   "site": "",
-   "yandex": "https://yandex.ru/maps/org/190744510752/",
-   "contacts": [
-    {
-     "type": "vkontakte",
-     "label": "ВКонтакте",
-     "url": "https://vk.ru/public221032176",
-     "title": "vk.ru/public221032176"
-    }
-   ]
-  },
-  {
-   "id": "240040995161",
-   "name": "Tiffany",
-   "address": "ул. Дзержинского, 47А",
-   "fullAddress": "Курск, улица Дзержинского, 47А",
-   "categories": [
-    "Парикмахерская",
-    "стилисты"
-   ],
-   "phones": [
-    "+7 (4712) 54-69-31"
-   ],
-   "rating": 4.7,
-   "reviews": 68,
-   "ratings": 118,
-   "hours": "ежедневно, 09:00–19:00",
-   "socials": [],
-   "urls": [],
-   "coords": [
-    36.178908,
-    51.725109
-   ],
-   "query": "парикмахерские",
-   "city": "8/kursk",
-   "sites": [],
-   "has_site": false,
-   "site": "",
-   "yandex": "https://yandex.ru/maps/org/240040995161/",
-   "contacts": []
-  },
-  {
-   "id": "102110999270",
-   "name": "Эскобар",
-   "address": "ул. Евгения Клевцова, 8",
-   "fullAddress": "Курск, улица Евгения Клевцова, 8",
-   "categories": [
-    "Барбершоп"
-   ],
-   "phones": [
-    "+7 (961) 199-87-82"
-   ],
-   "rating": 5,
-   "reviews": 67,
-   "ratings": 105,
-   "hours": "ежедневно, 10:00–20:00",
-   "socials": [
-    {
-     "type": "vkontakte",
-     "url": "https://vk.ru/id851326288",
-     "title": "vk.ru/id851326288"
-    }
-   ],
-   "urls": [],
-   "coords": [
-    36.172625,
-    51.804477
-   ],
-   "query": "барбершоп",
-   "city": "8/kursk",
-   "sites": [],
-   "has_site": false,
-   "site": "",
-   "yandex": "https://yandex.ru/maps/org/102110999270/",
-   "contacts": [
-    {
-     "type": "vkontakte",
-     "label": "ВКонтакте",
-     "url": "https://vk.ru/id851326288",
-     "title": "vk.ru/id851326288"
-    }
-   ]
+   "email": ""
   },
   {
    "id": "71644057964",
@@ -3257,6 +3188,7 @@
    ],
    "query": "детский центр",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -3274,7 +3206,8 @@
      "url": "https://vk.ru/uchenyy_kot_kursk",
      "title": "vk.ru/uchenyy_kot_kursk"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "44581477692",
@@ -3306,6 +3239,7 @@
    ],
    "query": "маникюр",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -3317,7 +3251,8 @@
      "url": "https://vk.ru/studiakrasotiglazur",
      "title": "vk.ru/studiakrasotiglazur"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "1782575708",
@@ -3350,6 +3285,7 @@
    ],
    "query": "фотограф",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -3361,7 +3297,8 @@
      "url": "http://vk.ru/fotostudio_17_05",
      "title": "vk.ru/fotostudio_17_05"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "217870137770",
@@ -3397,6 +3334,7 @@
    ],
    "query": "барбершоп",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -3414,7 +3352,8 @@
      "url": "https://vk.ru/sb_barbershop",
      "title": "vk.ru/sb_barbershop"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "1087084794",
@@ -3462,6 +3401,7 @@
    ],
    "query": "цветочные",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -3491,7 +3431,96 @@
      "url": "http://vk.ru/svetlana_florist",
      "title": "vk.ru/svetlana_florist"
     }
-   ]
+   ],
+   "email": ""
+  },
+  {
+   "id": "4480839835",
+   "name": "Юзгу",
+   "address": "ул. Пучковка, 53А",
+   "fullAddress": "Курск, улица Пучковка, 53А",
+   "categories": [
+    "Автосервис, автотехцентр"
+   ],
+   "phones": [
+    "+7 (910) 312-37-70"
+   ],
+   "rating": 5,
+   "reviews": 59,
+   "ratings": 132,
+   "hours": "вт-сб 10:00–19:00",
+   "socials": [
+    {
+     "type": "telegram",
+     "url": "https://t.me/+79103123770",
+     "title": "@+79103123770"
+    },
+    {
+     "type": "viber",
+     "url": "https://viber.click/79103123770",
+     "title": "viber.click/79103123770"
+    },
+    {
+     "type": "whatsapp",
+     "url": "https://wa.me/79103123770?text=%D0%9E%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5+%E2%84%96B54799139+%D0%B8%D0%B7+%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81+%D0%9A%D0%B0%D1%80%D1%82%0A%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%9C%D0%B5%D0%BD%D1%8F+%D0%B7%D0%B0%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE+%D0%B2%D0%B0%D1%88%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
+     "title": "+79103123770"
+    },
+    {
+     "type": "viber",
+     "url": "https://viber.click/79207177772",
+     "title": "viber.click/79207177772"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.ru/atc_swsu",
+     "title": "vk.ru/atc_swsu"
+    }
+   ],
+   "urls": [],
+   "coords": [
+    36.141155,
+    51.757051
+   ],
+   "query": "автосервис",
+   "city": "8/kursk",
+   "emails": [],
+   "sites": [],
+   "has_site": false,
+   "site": "",
+   "yandex": "https://yandex.ru/maps/org/4480839835/",
+   "contacts": [
+    {
+     "type": "telegram",
+     "label": "Telegram",
+     "url": "https://t.me/+79103123770",
+     "title": "@+79103123770"
+    },
+    {
+     "type": "viber",
+     "label": "Viber",
+     "url": "https://viber.click/79103123770",
+     "title": "viber.click/79103123770"
+    },
+    {
+     "type": "whatsapp",
+     "label": "WhatsApp",
+     "url": "https://wa.me/79103123770?text=%D0%9E%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5+%E2%84%96B54799139+%D0%B8%D0%B7+%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81+%D0%9A%D0%B0%D1%80%D1%82%0A%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%9C%D0%B5%D0%BD%D1%8F+%D0%B7%D0%B0%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE+%D0%B2%D0%B0%D1%88%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
+     "title": "+79103123770"
+    },
+    {
+     "type": "viber",
+     "label": "Viber",
+     "url": "https://viber.click/79207177772",
+     "title": "viber.click/79207177772"
+    },
+    {
+     "type": "vkontakte",
+     "label": "ВКонтакте",
+     "url": "https://vk.ru/atc_swsu",
+     "title": "vk.ru/atc_swsu"
+    }
+   ],
+   "email": ""
   },
   {
    "id": "85661575726",
@@ -3527,6 +3556,7 @@
    ],
    "query": "маникюр",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -3544,7 +3574,8 @@
      "url": "https://viber.click/79524918888",
      "title": "viber.click/79524918888"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "1680108790",
@@ -3582,6 +3613,7 @@
    ],
    "query": "фотограф",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -3599,7 +3631,8 @@
      "url": "https://vk.ru/okna_studio",
      "title": "vk.ru/okna_studio"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "1373720769",
@@ -3624,11 +3657,13 @@
    ],
    "query": "автосервис",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1373720769/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "196083983676",
@@ -3671,6 +3706,7 @@
    ],
    "query": "парикмахерские",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -3694,71 +3730,8 @@
      "url": "https://vk.ru/id450996577",
      "title": "vk.ru/id450996577"
     }
-   ]
-  },
-  {
-   "id": "5738712337",
-   "name": "Белая фотостудия",
-   "address": "ул. Энгельса, 109",
-   "fullAddress": "Курск, улица Энгельса, 109",
-   "categories": [
-    "Фотостудия",
-    "видеосъёмка",
-    "аренда фотостудий"
    ],
-   "phones": [],
-   "rating": 4.7,
-   "reviews": 57,
-   "ratings": 140,
-   "hours": "ежедневно, 09:00–22:00",
-   "socials": [
-    {
-     "type": "vkontakte",
-     "url": "https://vk.ru/public200944515",
-     "title": "vk.ru/public200944515"
-    },
-    {
-     "type": "vkontakte",
-     "url": "https://vk.ru/club200944515",
-     "title": "vk.ru/club200944515"
-    },
-    {
-     "type": "vkontakte",
-     "url": "https://vk.ru/belayastudio",
-     "title": "vk.ru/belayastudio"
-    }
-   ],
-   "urls": [],
-   "coords": [
-    36.161946,
-    51.703964
-   ],
-   "query": "фотограф",
-   "city": "8/kursk",
-   "sites": [],
-   "has_site": false,
-   "site": "",
-   "yandex": "https://yandex.ru/maps/org/5738712337/",
-   "contacts": [
-    {
-     "type": "vkontakte",
-     "label": "ВКонтакте",
-     "url": "https://vk.ru/public200944515",
-     "title": "vk.ru/public200944515"
-    },
-    {
-     "type": "vkontakte",
-     "label": "ВКонтакте",
-     "url": "https://vk.ru/club200944515",
-     "title": "vk.ru/club200944515"
-    },
-    {
-     "type": "vkontakte",
-     "label": "ВКонтакте",
-     "url": "https://vk.ru/belayastudio",
-     "title": "vk.ru/belayastudio"
-    }
-   ]
+   "email": ""
   },
   {
    "id": "1587154995",
@@ -3785,66 +3758,58 @@
    ],
    "query": "парикмахерские",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1587154995/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
-   "id": "216727636392",
-   "name": "Bubble Plugg",
-   "address": "ул. Карла Маркса, 6",
-   "fullAddress": "Курск, улица Карла Маркса, 6",
+   "id": "185463991487",
+   "name": "Цветкоff",
+   "address": "ул. Энгельса, 109",
+   "fullAddress": "Курск, улица Энгельса, 109",
    "categories": [
-    "Кофейня",
-    "чай с собой",
-    "кофе с собой"
+    "Магазин цветов",
+    "доставка цветов и букетов"
    ],
    "phones": [
-    "+7 (906) 689-55-00"
+    "+7 (951) 317-12-22"
    ],
    "rating": 5,
-   "reviews": 51,
-   "ratings": 56,
-   "hours": "ежедневно, 10:00–22:00",
+   "reviews": 54,
+   "ratings": 64,
+   "hours": "ежедневно, 09:00–21:00",
    "socials": [
     {
-     "type": "telegram",
-     "url": "https://t.me/bubbleplu99",
-     "title": "@bubbleplu99"
-    },
-    {
      "type": "vkontakte",
-     "url": "https://vk.ru/bubbleplugg46",
-     "title": "vk.ru/bubbleplugg46"
+     "url": "https://vk.ru/tcvetkoff46",
+     "title": "vk.ru/tcvetkoff46"
     }
    ],
    "urls": [],
    "coords": [
-    36.190841,
-    51.748766
+    36.161951,
+    51.705683
    ],
-   "query": "кофейни",
+   "query": "цветочные",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
-   "yandex": "https://yandex.ru/maps/org/216727636392/",
+   "yandex": "https://yandex.ru/maps/org/185463991487/",
    "contacts": [
-    {
-     "type": "telegram",
-     "label": "Telegram",
-     "url": "https://t.me/bubbleplu99",
-     "title": "@bubbleplu99"
-    },
     {
      "type": "vkontakte",
      "label": "ВКонтакте",
-     "url": "https://vk.ru/bubbleplugg46",
-     "title": "vk.ru/bubbleplugg46"
+     "url": "https://vk.ru/tcvetkoff46",
+     "title": "vk.ru/tcvetkoff46"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "30956389253",
@@ -3875,6 +3840,7 @@
    ],
    "query": "кофейни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -3886,7 +3852,8 @@
      "url": "https://vk.ru/club225856525",
      "title": "vk.ru/club225856525"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "1804832446",
@@ -3923,6 +3890,7 @@
    ],
    "query": "маникюр",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -3940,7 +3908,8 @@
      "url": "https://vk.ru/bs.granat",
      "title": "vk.ru/bs.granat"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "44045358703",
@@ -3967,11 +3936,13 @@
    ],
    "query": "пекарни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/44045358703/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "97324756997",
@@ -4009,6 +3980,7 @@
    ],
    "query": "маникюр",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -4026,7 +3998,8 @@
      "url": "https://t.me/anufrievalelya",
      "title": "@anufrievalelya"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "195920065282",
@@ -4067,6 +4040,7 @@
    ],
    "query": "цветочные",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -4090,7 +4064,8 @@
      "url": "https://vk.ru/daria_elnikova_cveti",
      "title": "vk.ru/daria_elnikova_cveti"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "130163725320",
@@ -4128,6 +4103,7 @@
    ],
    "query": "парикмахерские",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -4145,7 +4121,8 @@
      "url": "https://vk.ru/icon_of_style_kursk",
      "title": "vk.ru/icon_of_style_kursk"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "59863595161",
@@ -4168,11 +4145,13 @@
    ],
    "query": "пекарни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/59863595161/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "1795967004",
@@ -4220,6 +4199,7 @@
    ],
    "query": "цветочные",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -4249,7 +4229,8 @@
      "url": "https://vk.ru/flowercorner",
      "title": "vk.ru/flowercorner"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "1801170828",
@@ -4274,11 +4255,13 @@
    ],
    "query": "автосервис",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1801170828/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "1719965067",
@@ -4322,6 +4305,7 @@
    ],
    "query": "фотограф",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -4345,7 +4329,8 @@
      "url": "https://vk.ru/magazinfoto_kursk",
      "title": "vk.ru/magazinfoto_kursk"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "239978677578",
@@ -4368,11 +4353,13 @@
    ],
    "query": "пекарни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/239978677578/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "187209070949",
@@ -4408,6 +4395,7 @@
    ],
    "query": "барбершоп",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -4425,7 +4413,8 @@
      "url": "https://vk.ru/id200004211019",
      "title": "vk.ru/id200004211019"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "127466402764",
@@ -4461,6 +4450,7 @@
    ],
    "query": "маникюр",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -4478,7 +4468,8 @@
      "url": "https://vk.ru/elios_nail",
      "title": "vk.ru/elios_nail"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "89897293611",
@@ -4510,6 +4501,7 @@
    ],
    "query": "пекарни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -4521,7 +4513,8 @@
      "url": "https://vk.ru/poleznoe_est46",
      "title": "vk.ru/poleznoe_est46"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "224375499115",
@@ -4548,11 +4541,13 @@
    ],
    "query": "пекарни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/224375499115/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "35471517347",
@@ -4584,6 +4579,7 @@
    ],
    "query": "барбершоп",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -4595,7 +4591,64 @@
      "url": "https://vk.ru/tolstoyroom46",
      "title": "vk.ru/tolstoyroom46"
     }
-   ]
+   ],
+   "email": ""
+  },
+  {
+   "id": "96052326665",
+   "name": "Цветочный домик",
+   "address": "ул. Дзержинского, 84А",
+   "fullAddress": "Курск, улица Дзержинского, 84А",
+   "categories": [
+    "Магазин цветов"
+   ],
+   "phones": [
+    "+7 (915) 518-83-03",
+    "+7 (920) 709-70-09"
+   ],
+   "rating": 5,
+   "reviews": 40,
+   "ratings": 51,
+   "hours": "ежедневно, 09:00–20:00",
+   "socials": [
+    {
+     "type": "whatsapp",
+     "url": "https://wa.me/89207097009?text=%D0%9E%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5+%E2%84%96B55557608+%D0%B8%D0%B7+%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81+%D0%9A%D0%B0%D1%80%D1%82%0A%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%9C%D0%B5%D0%BD%D1%8F+%D0%B7%D0%B0%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE+%D0%B2%D0%B0%D1%88%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
+     "title": "+89207097009"
+    },
+    {
+     "type": "telegram",
+     "url": "https://t.me/89207097009",
+     "title": "@89207097009"
+    }
+   ],
+   "urls": [],
+   "coords": [
+    36.173954,
+    51.722793
+   ],
+   "query": "цветочные",
+   "city": "8/kursk",
+   "emails": [],
+   "sites": [],
+   "has_site": false,
+   "site": "",
+   "yandex": "https://yandex.ru/maps/org/96052326665/",
+   "contacts": [
+    {
+     "type": "whatsapp",
+     "label": "WhatsApp",
+     "url": "https://wa.me/89207097009?text=%D0%9E%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5+%E2%84%96B55557608+%D0%B8%D0%B7+%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81+%D0%9A%D0%B0%D1%80%D1%82%0A%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%9C%D0%B5%D0%BD%D1%8F+%D0%B7%D0%B0%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE+%D0%B2%D0%B0%D1%88%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
+     "title": "+89207097009"
+    },
+    {
+     "type": "telegram",
+     "label": "Telegram",
+     "url": "https://t.me/89207097009",
+     "title": "@89207097009"
+    }
+   ],
+   "email": ""
   },
   {
    "id": "228395886770",
@@ -4628,6 +4681,7 @@
    ],
    "query": "парикмахерские",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -4639,37 +4693,8 @@
      "url": "https://vk.ru/id859029344",
      "title": "vk.ru/id859029344"
     }
-   ]
-  },
-  {
-   "id": "212936972037",
-   "name": "Для Вас",
-   "address": "просп. Вячеслава Клыкова, 35А",
-   "fullAddress": "Курск, проспект Вячеслава Клыкова, 35А",
-   "categories": [
-    "Ателье по пошиву одежды",
-    "ремонт одежды"
    ],
-   "phones": [
-    "+7 (909) 418-14-15"
-   ],
-   "rating": 4.6,
-   "reviews": 39,
-   "ratings": 44,
-   "hours": "ежедневно, 09:00–20:00",
-   "socials": [],
-   "urls": [],
-   "coords": [
-    36.133906,
-    51.720665
-   ],
-   "query": "ателье",
-   "city": "8/kursk",
-   "sites": [],
-   "has_site": false,
-   "site": "",
-   "yandex": "https://yandex.ru/maps/org/212936972037/",
-   "contacts": []
+   "email": ""
   },
   {
    "id": "1018449433",
@@ -4710,6 +4735,7 @@
    ],
    "query": "детский центр",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -4733,7 +4759,8 @@
      "url": "https://vk.ru/poznai46",
      "title": "vk.ru/poznai46"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "109130679348",
@@ -4771,6 +4798,7 @@
    ],
    "query": "детский центр",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -4788,7 +4816,8 @@
      "url": "https://vk.ru/club_mampaps",
      "title": "vk.ru/club_mampaps"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "189373897683",
@@ -4825,6 +4854,7 @@
    ],
    "query": "кондитерские",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -4842,7 +4872,8 @@
      "url": "https://t.me/nebo_046",
      "title": "@nebo_046"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "57108959290",
@@ -4878,8 +4909,9 @@
     36.185339,
     51.761278
    ],
-   "query": "торты на заказ",
+   "query": "кондитерские",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -4897,7 +4929,8 @@
      "url": "https://vk.ru/tortlyandiya",
      "title": "vk.ru/tortlyandiya"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "221341271494",
@@ -4945,6 +4978,7 @@
    ],
    "query": "ателье",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -4974,7 +5008,8 @@
      "url": "https://vk.ru/atelie_tomart",
      "title": "vk.ru/atelie_tomart"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "26518927431",
@@ -4983,8 +5018,8 @@
    "fullAddress": "Курск, улица Дзержинского, 47А",
    "categories": [
     "Пекарня",
-    "кофейня",
-    "кондитерская"
+    "кондитерская",
+    "кофейня"
    ],
    "phones": [
     "+7 (919) 132-63-25"
@@ -5005,8 +5040,9 @@
     36.178983,
     51.725123
    ],
-   "query": "пекарни",
+   "query": "кондитерские",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -5018,7 +5054,8 @@
      "url": "https://vk.ru/sdobno_udobno",
      "title": "vk.ru/sdobno_udobno"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "1293924205",
@@ -5044,11 +5081,13 @@
    ],
    "query": "автосервис",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1293924205/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "239997809506",
@@ -5071,11 +5110,13 @@
    ],
    "query": "кондитерские",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/239997809506/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "112411973418",
@@ -5098,11 +5139,69 @@
    ],
    "query": "пекарни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/112411973418/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
+  },
+  {
+   "id": "79977625289",
+   "name": "Цветы Botanika",
+   "address": "ул. Ватутина, 14",
+   "fullAddress": "Курск, улица Ватутина, 14",
+   "categories": [
+    "Магазин цветов",
+    "товары для праздника"
+   ],
+   "phones": [
+    "+7 (999) 745-11-73"
+   ],
+   "rating": 4.9,
+   "reviews": 31,
+   "ratings": 40,
+   "hours": "ежедневно, круглосуточно",
+   "socials": [
+    {
+     "type": "whatsapp",
+     "url": "https://wa.me/79997451173?text=%D0%9E%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5+%D0%B8%D0%B7+%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81+%D0%9A%D0%B0%D1%80%D1%82%0A%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%9C%D0%B5%D0%BD%D1%8F+%D0%B7%D0%B0%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE+%D0%B2%D0%B0%D1%88%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
+     "title": "+79997451173"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.ru/botanika_kursk",
+     "title": "vk.ru/botanika_kursk"
+    }
+   ],
+   "urls": [],
+   "coords": [
+    36.189978,
+    51.738391
+   ],
+   "query": "цветочные",
+   "city": "8/kursk",
+   "emails": [],
+   "sites": [],
+   "has_site": false,
+   "site": "",
+   "yandex": "https://yandex.ru/maps/org/79977625289/",
+   "contacts": [
+    {
+     "type": "whatsapp",
+     "label": "WhatsApp",
+     "url": "https://wa.me/79997451173?text=%D0%9E%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5+%D0%B8%D0%B7+%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81+%D0%9A%D0%B0%D1%80%D1%82%0A%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%9C%D0%B5%D0%BD%D1%8F+%D0%B7%D0%B0%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE+%D0%B2%D0%B0%D1%88%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
+     "title": "+79997451173"
+    },
+    {
+     "type": "vkontakte",
+     "label": "ВКонтакте",
+     "url": "https://vk.ru/botanika_kursk",
+     "title": "vk.ru/botanika_kursk"
+    }
+   ],
+   "email": ""
   },
   {
    "id": "92901419442",
@@ -5137,6 +5236,7 @@
    ],
    "query": "автосервис",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -5148,7 +5248,8 @@
      "url": "https://max.ru/u/f9LHodD0cOLRFqflkxy_6e-7eD9K-cYD6NJxWa9sCMBUqjbD8Gy_vIDw2qY",
      "title": "max.ru/u/f9LHodD0cOLRFqflkxy_6e-7eD9K-cYD6NJxWa9sCMBUqjbD8Gy_vIDw2qY"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "123702249447",
@@ -5173,53 +5274,13 @@
    ],
    "query": "пекарни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/123702249447/",
-   "contacts": []
-  },
-  {
-   "id": "230904861136",
-   "name": "Галант",
-   "address": "ул. Радищева, 93",
-   "fullAddress": "Курск, улица Радищева, 93",
-   "categories": [
-    "Кофейня"
-   ],
-   "phones": [
-    "+7 (960) 683-10-49"
-   ],
-   "rating": 4.8,
-   "reviews": 29,
-   "ratings": 42,
-   "hours": "ежедневно, 10:00–22:00",
-   "socials": [
-    {
-     "type": "vkontakte",
-     "url": "https://vk.ru/coffegalant",
-     "title": "vk.ru/coffegalant"
-    }
-   ],
-   "urls": [],
-   "coords": [
-    36.190401,
-    51.746803
-   ],
-   "query": "кофейни",
-   "city": "8/kursk",
-   "sites": [],
-   "has_site": false,
-   "site": "",
-   "yandex": "https://yandex.ru/maps/org/230904861136/",
-   "contacts": [
-    {
-     "type": "vkontakte",
-     "label": "ВКонтакте",
-     "url": "https://vk.ru/coffegalant",
-     "title": "vk.ru/coffegalant"
-    }
-   ]
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "166320956607",
@@ -5242,41 +5303,13 @@
    ],
    "query": "пекарни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/166320956607/",
-   "contacts": []
-  },
-  {
-   "id": "1792968592",
-   "name": "Ваш стиль",
-   "address": "ул. Дейнеки, 5Е, микрорайон Курского Завода Тракторных Запчастей",
-   "fullAddress": "Курск, микрорайон Курского Завода Тракторных Запчастей, улица Дейнеки, 5Е",
-   "categories": [
-    "Ателье по пошиву одежды",
-    "ремонт одежды"
-   ],
-   "phones": [
-    "+7 (920) 267-80-01"
-   ],
-   "rating": 4.9,
-   "reviews": 26,
-   "ratings": 41,
-   "hours": "пн-пт 10:00–18:30, сб,вс 11:00–16:00",
-   "socials": [],
-   "urls": [],
-   "coords": [
-    36.141703,
-    51.709
-   ],
-   "query": "ателье",
-   "city": "8/kursk",
-   "sites": [],
-   "has_site": false,
-   "site": "",
-   "yandex": "https://yandex.ru/maps/org/1792968592/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "1379025292",
@@ -5313,6 +5346,7 @@
    ],
    "query": "детский центр",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -5330,47 +5364,40 @@
      "url": "https://vk.ru/kroha_club",
      "title": "vk.ru/kroha_club"
     }
-   ]
+   ],
+   "email": ""
   },
   {
-   "id": "184832662007",
-   "name": "Coffee Soul",
-   "address": "ул. 50 лет Октября, 93",
-   "fullAddress": "Курск, улица 50 лет Октября, 93",
+   "id": "187987000951",
+   "name": "Винтаж",
+   "address": "просп. Надежды Плевицкой, 35",
+   "fullAddress": "Курск, проспект Надежды Плевицкой, 35",
    "categories": [
-    "Кофейня"
+    "Ремонт одежды",
+    "ателье по пошиву одежды"
    ],
-   "phones": [],
-   "rating": 4.8,
-   "reviews": 23,
-   "ratings": 30,
-   "hours": "ежедневно, 08:00–21:00",
-   "socials": [
-    {
-     "type": "vkontakte",
-     "url": "https://vk.ru/mgmcoffeesoul",
-     "title": "vk.ru/mgmcoffeesoul"
-    }
+   "phones": [
+    "+7 (919) 132-05-00"
    ],
+   "rating": 4.7,
+   "reviews": 22,
+   "ratings": 31,
+   "hours": "пн-сб 10:00–19:00",
+   "socials": [],
    "urls": [],
    "coords": [
-    36.15737,
-    51.729875
+    36.118099,
+    51.71997
    ],
-   "query": "кофейни",
+   "query": "ателье",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
-   "yandex": "https://yandex.ru/maps/org/184832662007/",
-   "contacts": [
-    {
-     "type": "vkontakte",
-     "label": "ВКонтакте",
-     "url": "https://vk.ru/mgmcoffeesoul",
-     "title": "vk.ru/mgmcoffeesoul"
-    }
-   ]
+   "yandex": "https://yandex.ru/maps/org/187987000951/",
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "46365620120",
@@ -5402,6 +5429,7 @@
    ],
    "query": "торты на заказ",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -5413,7 +5441,8 @@
      "url": "https://vk.ru/marmil46",
      "title": "vk.ru/marmil46"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "1438778928",
@@ -5451,6 +5480,7 @@
    ],
    "query": "кондитерские",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -5468,79 +5498,63 @@
      "url": "https://vk.ru/caramel_kursk",
      "title": "vk.ru/caramel_kursk"
     }
-   ]
+   ],
+   "email": ""
   },
   {
-   "id": "27467357993",
-   "name": "Ателье Марины Линер",
-   "address": "ул. Карла Маркса, 59",
-   "fullAddress": "Курск, улица Карла Маркса, 59",
+   "id": "207803564134",
+   "name": "Мега Барбер",
+   "address": "ул. Димитрова, 66",
+   "fullAddress": "Курск, улица Димитрова, 66",
    "categories": [
-    "Ремонт одежды",
-    "шторы, карнизы"
+    "Барбершоп"
    ],
    "phones": [
-    "+7 (910) 731-65-55"
+    "+7 (960) 685-55-65"
    ],
-   "rating": 4.9,
+   "rating": 4.8,
    "reviews": 21,
-   "ratings": 25,
-   "hours": "пн-чт 10:00–18:00, пт 10:00–15:00",
+   "ratings": 28,
+   "hours": "ежедневно, 10:00–22:00",
    "socials": [
     {
+     "type": "telegram",
+     "url": "https://t.me/MegaBarber",
+     "title": "@MegaBarber"
+    },
+    {
      "type": "vkontakte",
-     "url": "https://vk.ru/club172276452",
-     "title": "vk.ru/club172276452"
+     "url": "https://vk.ru/club236805543",
+     "title": "vk.ru/club236805543"
     }
    ],
    "urls": [],
    "coords": [
-    36.188416,
-    51.758255
+    36.186908,
+    51.742906
    ],
-   "query": "ателье",
+   "query": "барбершоп",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
-   "yandex": "https://yandex.ru/maps/org/27467357993/",
+   "yandex": "https://yandex.ru/maps/org/207803564134/",
    "contacts": [
+    {
+     "type": "telegram",
+     "label": "Telegram",
+     "url": "https://t.me/MegaBarber",
+     "title": "@MegaBarber"
+    },
     {
      "type": "vkontakte",
      "label": "ВКонтакте",
-     "url": "https://vk.ru/club172276452",
-     "title": "vk.ru/club172276452"
+     "url": "https://vk.ru/club236805543",
+     "title": "vk.ru/club236805543"
     }
-   ]
-  },
-  {
-   "id": "37285612152",
-   "name": "Ателье",
-   "address": "Союзная ул., 19",
-   "fullAddress": "Курск, Союзная улица, 19",
-   "categories": [
-    "Ремонт одежды"
    ],
-   "phones": [
-    "+7 (904) 524-94-24"
-   ],
-   "rating": 4.9,
-   "reviews": 21,
-   "ratings": 27,
-   "hours": "вт-сб 08:00–17:00",
-   "socials": [],
-   "urls": [],
-   "coords": [
-    36.239916,
-    51.747138
-   ],
-   "query": "ателье",
-   "city": "8/kursk",
-   "sites": [],
-   "has_site": false,
-   "site": "",
-   "yandex": "https://yandex.ru/maps/org/37285612152/",
-   "contacts": []
+   "email": ""
   },
   {
    "id": "55031312082",
@@ -5591,6 +5605,7 @@
    ],
    "query": "пекарни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -5626,7 +5641,8 @@
      "url": "https://vk.ru/club188123395",
      "title": "vk.ru/club188123395"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "39831763679",
@@ -5658,6 +5674,7 @@
    ],
    "query": "ателье",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -5669,49 +5686,8 @@
      "url": "https://vk.ru/new_atelier",
      "title": "vk.ru/new_atelier"
     }
-   ]
-  },
-  {
-   "id": "179280692866",
-   "name": "Макошь",
-   "address": "ул. Дзержинского, 25",
-   "fullAddress": "Курск, улица Дзержинского, 25",
-   "categories": [
-    "Ателье по пошиву одежды"
    ],
-   "phones": [
-    "+7 (951) 338-35-65"
-   ],
-   "rating": 4.6,
-   "reviews": 18,
-   "ratings": 20,
-   "hours": "ежедневно, 10:00–18:00",
-   "socials": [
-    {
-     "type": "whatsapp",
-     "url": "https://wa.me/79513383565?text=%D0%9E%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5+%D0%B8%D0%B7+%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81+%D0%9A%D0%B0%D1%80%D1%82%0A%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%9C%D0%B5%D0%BD%D1%8F+%D0%B7%D0%B0%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE+%D0%B2%D0%B0%D1%88%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
-     "title": "+79513383565"
-    }
-   ],
-   "urls": [],
-   "coords": [
-    36.184839,
-    51.727882
-   ],
-   "query": "ателье",
-   "city": "8/kursk",
-   "sites": [],
-   "has_site": false,
-   "site": "",
-   "yandex": "https://yandex.ru/maps/org/179280692866/",
-   "contacts": [
-    {
-     "type": "whatsapp",
-     "label": "WhatsApp",
-     "url": "https://wa.me/79513383565?text=%D0%9E%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5+%D0%B8%D0%B7+%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81+%D0%9A%D0%B0%D1%80%D1%82%0A%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%9C%D0%B5%D0%BD%D1%8F+%D0%B7%D0%B0%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE+%D0%B2%D0%B0%D1%88%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
-     "title": "+79513383565"
-    }
-   ]
+   "email": ""
   },
   {
    "id": "76298957801",
@@ -5734,11 +5710,13 @@
    ],
    "query": "пекарни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/76298957801/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "4179839400",
@@ -5763,11 +5741,13 @@
    ],
    "query": "пекарни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/4179839400/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "1386526617",
@@ -5796,64 +5776,169 @@
    ],
    "query": "ателье",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1386526617/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
-   "id": "54332829429",
-   "name": "Мастерская Кондитера",
-   "address": "просп. Вячеслава Клыкова, 8",
-   "fullAddress": "Курск, проспект Вячеслава Клыкова, 8",
+   "id": "142224704995",
+   "name": "Лорер",
+   "address": "Клюквинская ул., 9, д. 1-я Моква",
+   "fullAddress": "Курский район, Моковский сельсовет, деревня 1-я Моква, Клюквинская улица, 9",
    "categories": [
-    "Кондитерская"
+    "Автосервис, автотехцентр",
+    "оклейка машин",
+    "автоакустика"
    ],
    "phones": [
-    "+7 (910) 279-02-50"
+    "+7 (901) 878-00-87"
    ],
-   "rating": 4.6,
-   "reviews": 15,
-   "ratings": 33,
-   "hours": "пн-пт 09:00–20:00, сб,вс 09:00–19:00",
+   "rating": 4.9,
+   "reviews": 16,
+   "ratings": 20,
+   "hours": "пн-сб 09:00–20:00",
    "socials": [
     {
-     "type": "vkontakte",
-     "url": "https://vk.ru/id647874926",
-     "title": "vk.ru/id647874926"
+     "type": "max",
+     "url": "https://max.ru/u/f9LHodD0cOLKLBYfQUQCdXcaB7hhxXAvfjp7v0IUEPifd-rkxzDKRCd9bYk",
+     "title": "max.ru/u/f9LHodD0cOLKLBYfQUQCdXcaB7hhxXAvfjp7v0IUEPifd-rkxzDKRCd9bYk"
+    },
+    {
+     "type": "telegram",
+     "url": "https://t.me/Lorer_auto",
+     "title": "@Lorer_auto"
     },
     {
      "type": "vkontakte",
-     "url": "https://vk.ru/konditer_46",
-     "title": "vk.ru/konditer_46"
+     "url": "https://vk.ru/club240504360",
+     "title": "vk.ru/club240504360"
     }
    ],
    "urls": [],
    "coords": [
-    36.139763,
-    51.725611
+    36.08151,
+    51.723123
    ],
-   "query": "кондитерские",
+   "query": "автосервис",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
-   "yandex": "https://yandex.ru/maps/org/54332829429/",
+   "yandex": "https://yandex.ru/maps/org/142224704995/",
    "contacts": [
     {
-     "type": "vkontakte",
-     "label": "ВКонтакте",
-     "url": "https://vk.ru/id647874926",
-     "title": "vk.ru/id647874926"
+     "type": "max",
+     "label": "MAX",
+     "url": "https://max.ru/u/f9LHodD0cOLKLBYfQUQCdXcaB7hhxXAvfjp7v0IUEPifd-rkxzDKRCd9bYk",
+     "title": "max.ru/u/f9LHodD0cOLKLBYfQUQCdXcaB7hhxXAvfjp7v0IUEPifd-rkxzDKRCd9bYk"
+    },
+    {
+     "type": "telegram",
+     "label": "Telegram",
+     "url": "https://t.me/Lorer_auto",
+     "title": "@Lorer_auto"
     },
     {
      "type": "vkontakte",
      "label": "ВКонтакте",
-     "url": "https://vk.ru/konditer_46",
-     "title": "vk.ru/konditer_46"
+     "url": "https://vk.ru/club240504360",
+     "title": "vk.ru/club240504360"
     }
-   ]
+   ],
+   "email": ""
+  },
+  {
+   "id": "95305728588",
+   "name": "Копл",
+   "address": "ул. Щепкина, 11",
+   "fullAddress": "Курск, улица Щепкина, 11",
+   "categories": [
+    "Барбершоп"
+   ],
+   "phones": [
+    "+7 (920) 711-90-91"
+   ],
+   "rating": 4.6,
+   "reviews": 16,
+   "ratings": 22,
+   "hours": "ежедневно, 10:00–22:00",
+   "socials": [],
+   "urls": [],
+   "coords": [
+    36.175794,
+    51.72683
+   ],
+   "query": "барбершоп",
+   "city": "8/kursk",
+   "emails": [],
+   "sites": [],
+   "has_site": false,
+   "site": "",
+   "yandex": "https://yandex.ru/maps/org/95305728588/",
+   "contacts": [],
+   "email": ""
+  },
+  {
+   "id": "132138585997",
+   "name": "Red Fox",
+   "address": "ул. Александра Невского, 13В",
+   "fullAddress": "Курск, улица Александра Невского, 13В",
+   "categories": [
+    "Меховое ателье",
+    "ремонт одежды",
+    "ателье по пошиву одежды"
+   ],
+   "phones": [
+    "+7 (930) 854-15-99"
+   ],
+   "rating": 4.7,
+   "reviews": 15,
+   "ratings": 16,
+   "hours": "пн-пт 10:00–18:00",
+   "socials": [
+    {
+     "type": "whatsapp",
+     "url": "https://wa.me/79308541599?text=%D0%9E%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5+%D0%B8%D0%B7+%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81+%D0%9A%D0%B0%D1%80%D1%82%0A%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%9C%D0%B5%D0%BD%D1%8F+%D0%B7%D0%B0%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE+%D0%B2%D0%B0%D1%88%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
+     "title": "+79308541599"
+    },
+    {
+     "type": "vkontakte",
+     "url": "https://vk.ru/redfox_atelier46",
+     "title": "vk.ru/redfox_atelier46"
+    }
+   ],
+   "urls": [],
+   "coords": [
+    36.188743,
+    51.72456
+   ],
+   "query": "ателье",
+   "city": "8/kursk",
+   "emails": [],
+   "sites": [],
+   "has_site": false,
+   "site": "",
+   "yandex": "https://yandex.ru/maps/org/132138585997/",
+   "contacts": [
+    {
+     "type": "whatsapp",
+     "label": "WhatsApp",
+     "url": "https://wa.me/79308541599?text=%D0%9E%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5+%D0%B8%D0%B7+%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81+%D0%9A%D0%B0%D1%80%D1%82%0A%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%9C%D0%B5%D0%BD%D1%8F+%D0%B7%D0%B0%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE+%D0%B2%D0%B0%D1%88%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
+     "title": "+79308541599"
+    },
+    {
+     "type": "vkontakte",
+     "label": "ВКонтакте",
+     "url": "https://vk.ru/redfox_atelier46",
+     "title": "vk.ru/redfox_atelier46"
+    }
+   ],
+   "email": ""
   },
   {
    "id": "1758447415",
@@ -5881,11 +5966,13 @@
    ],
    "query": "ателье",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1758447415/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "184993531490",
@@ -5911,11 +5998,13 @@
    ],
    "query": "пекарни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/184993531490/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "198354173222",
@@ -5940,64 +6029,46 @@
    ],
    "query": "пекарни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/198354173222/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
-   "id": "32355255331",
-   "name": "Эмилия",
-   "address": "Студенческая ул., 8А",
-   "fullAddress": "Курск, Студенческая улица, 8А",
+   "id": "162347358889",
+   "name": "Фото 5D",
+   "address": "ул. Ленина, 60",
+   "fullAddress": "Курск, улица Ленина, 60",
    "categories": [
-    "Магазин цветов"
+    "Фотоуслуги",
+    "полиграфические услуги",
+    "копировальный центр"
    ],
    "phones": [
-    "+7 (915) 519-91-56"
+    "+7 (903) 633-50-50"
    ],
-   "rating": 4.7,
-   "reviews": 13,
-   "ratings": 18,
-   "hours": "ежедневно, 08:00–21:00",
-   "socials": [
-    {
-     "type": "vkontakte",
-     "url": "https://vk.ru/Emilia_46",
-     "title": "vk.ru/Emilia_46"
-    },
-    {
-     "type": "vkontakte",
-     "url": "https://vk.ru/kaspiy46",
-     "title": "vk.ru/kaspiy46"
-    }
-   ],
+   "rating": 3.9,
+   "reviews": 14,
+   "ratings": 22,
+   "hours": "пн-пт 10:00–13:00",
+   "socials": [],
    "urls": [],
    "coords": [
-    36.144183,
-    51.739531
+    36.193031,
+    51.741542
    ],
-   "query": "цветочные",
+   "query": "фотограф",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
-   "yandex": "https://yandex.ru/maps/org/32355255331/",
-   "contacts": [
-    {
-     "type": "vkontakte",
-     "label": "ВКонтакте",
-     "url": "https://vk.ru/Emilia_46",
-     "title": "vk.ru/Emilia_46"
-    },
-    {
-     "type": "vkontakte",
-     "label": "ВКонтакте",
-     "url": "https://vk.ru/kaspiy46",
-     "title": "vk.ru/kaspiy46"
-    }
-   ]
+   "yandex": "https://yandex.ru/maps/org/162347358889/",
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "1318460428",
@@ -6034,6 +6105,7 @@
    ],
    "query": "детский центр",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -6051,36 +6123,40 @@
      "url": "http://vk.ru/club69665359",
      "title": "vk.ru/club69665359"
     }
-   ]
+   ],
+   "email": ""
   },
   {
-   "id": "1782839787",
-   "name": "Пчелка с иголкой",
-   "address": "Верхняя Луговая ул., 6",
-   "fullAddress": "Курск, Верхняя Луговая улица, 6",
+   "id": "1134743165",
+   "name": "Зимушка",
+   "address": "ул. Димитрова, 71",
+   "fullAddress": "Курск, улица Димитрова, 71",
    "categories": [
-    "Ателье по пошиву одежды"
+    "Ателье по пошиву одежды",
+    "меховое ателье"
    ],
    "phones": [
-    "+7 (951) 317-84-06"
+    "+7 (951) 319-24-24"
    ],
-   "rating": 4.4,
+   "rating": 4.5,
    "reviews": 12,
-   "ratings": 29,
-   "hours": "ежедневно, 09:00–18:00",
+   "ratings": 16,
+   "hours": "вт-сб 10:00–18:00",
    "socials": [],
    "urls": [],
    "coords": [
-    36.182631,
-    51.728026
+    36.187381,
+    51.742893
    ],
    "query": "ателье",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
-   "yandex": "https://yandex.ru/maps/org/1782839787/",
-   "contacts": []
+   "yandex": "https://yandex.ru/maps/org/1134743165/",
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "209253111751",
@@ -6123,6 +6199,7 @@
    ],
    "query": "торты на заказ",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -6146,7 +6223,8 @@
      "url": "https://vk.ru/lascake",
      "title": "vk.ru/lascake"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "186633023637",
@@ -6172,11 +6250,13 @@
    ],
    "query": "торты на заказ",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/186633023637/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "135425676879",
@@ -6212,6 +6292,7 @@
    ],
    "query": "парикмахерские",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -6229,7 +6310,8 @@
      "url": "https://wa.me/79155122554?text=%D0%9E%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5+%D0%B8%D0%B7+%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81+%D0%9A%D0%B0%D1%80%D1%82%0A%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%9C%D0%B5%D0%BD%D1%8F+%D0%B7%D0%B0%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE+%D0%B2%D0%B0%D1%88%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
      "title": "+79155122554"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "8134364158",
@@ -6252,11 +6334,13 @@
    ],
    "query": "кондитерские",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/8134364158/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "1687728586",
@@ -6281,11 +6365,13 @@
    ],
    "query": "фотограф",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1687728586/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "57446111966",
@@ -6323,6 +6409,7 @@
    ],
    "query": "фотограф",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -6340,7 +6427,8 @@
      "url": "https://vk.ru/glazlab",
      "title": "vk.ru/glazlab"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "216455609438",
@@ -6371,6 +6459,7 @@
    ],
    "query": "пекарни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -6382,67 +6471,53 @@
      "url": "https://vk.ru/sdobno_udobno",
      "title": "vk.ru/sdobno_udobno"
     }
-   ]
+   ],
+   "email": ""
   },
   {
-   "id": "51466507072",
-   "name": "Белошвейка",
-   "address": "ул. Радищева, 2",
-   "fullAddress": "Курск, улица Радищева, 2",
+   "id": "161871756223",
+   "name": "Автосервис 46",
+   "address": "3-й Шоссейный пер., 36, микрорайон Пески, Курск",
+   "fullAddress": "Курск, микрорайон Пески, 3-й Шоссейный переулок, 36",
    "categories": [
-    "Ателье по пошиву одежды",
-    "карнавальные и театральные костюмы",
-    "услуги вышивки"
+    "Антикоррозийная обработка",
+    "автосервис, автотехцентр"
    ],
    "phones": [
-    "+7 (919) 275-33-94"
+    "+7 (901) 425-69-19"
    ],
-   "rating": 4.3,
-   "reviews": 9,
-   "ratings": 15,
-   "hours": "пн-сб 10:00–17:30",
-   "socials": [],
+   "rating": 4.5,
+   "reviews": 8,
+   "ratings": 8,
+   "hours": "ежедневно, 10:00–18:00",
+   "socials": [
+    {
+     "type": "max",
+     "url": "https://max.ru/u/f9LHodD0cOI-Oz1UV0Xbs_HtseFO5Pk-t4OJcSMS2Pgi0h7BdLg_9XH8pRU",
+     "title": "max.ru/u/f9LHodD0cOI-Oz1UV0Xbs_HtseFO5Pk-t4OJcSMS2Pgi0h7BdLg_9XH8pRU"
+    }
+   ],
    "urls": [],
    "coords": [
-    36.190024,
-    51.729363
+    36.163233,
+    51.699281
    ],
-   "query": "ателье",
+   "query": "автосервис",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
-   "yandex": "https://yandex.ru/maps/org/51466507072/",
-   "contacts": []
-  },
-  {
-   "id": "24261756056",
-   "name": "Для Вас",
-   "address": "ул. Радищева, 79А",
-   "fullAddress": "Курск, улица Радищева, 79А",
-   "categories": [
-    "Ателье по пошиву одежды"
+   "yandex": "https://yandex.ru/maps/org/161871756223/",
+   "contacts": [
+    {
+     "type": "max",
+     "label": "MAX",
+     "url": "https://max.ru/u/f9LHodD0cOI-Oz1UV0Xbs_HtseFO5Pk-t4OJcSMS2Pgi0h7BdLg_9XH8pRU",
+     "title": "max.ru/u/f9LHodD0cOI-Oz1UV0Xbs_HtseFO5Pk-t4OJcSMS2Pgi0h7BdLg_9XH8pRU"
+    }
    ],
-   "phones": [
-    "+7 (951) 326-00-16"
-   ],
-   "rating": 4.3,
-   "reviews": 9,
-   "ratings": 12,
-   "hours": "пн-пт 10:00–19:00, перерыв 14:00–15:00, сб 10:00–16:00, перерыв 14:00–15:00",
-   "socials": [],
-   "urls": [],
-   "coords": [
-    36.190756,
-    51.744538
-   ],
-   "query": "ателье",
-   "city": "8/kursk",
-   "sites": [],
-   "has_site": false,
-   "site": "",
-   "yandex": "https://yandex.ru/maps/org/24261756056/",
-   "contacts": []
+   "email": ""
   },
   {
    "id": "168419037312",
@@ -6482,6 +6557,7 @@
    ],
    "query": "пекарни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -6505,7 +6581,8 @@
      "url": "https://wa.me/79915166897?text=%D0%9E%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5+%D0%B8%D0%B7+%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81+%D0%9A%D0%B0%D1%80%D1%82%0A%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%9C%D0%B5%D0%BD%D1%8F+%D0%B7%D0%B0%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE+%D0%B2%D0%B0%D1%88%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
      "title": "+79915166897"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "218625389090",
@@ -6534,6 +6611,7 @@
    ],
    "query": "пекарни",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -6545,7 +6623,42 @@
      "url": "https://vk.ru/sdobno_udobno",
      "title": "vk.ru/sdobno_udobno"
     }
-   ]
+   ],
+   "email": ""
+  },
+  {
+   "id": "1697947713",
+   "name": "Ателье",
+   "address": "Вокзальная ул., 1",
+   "fullAddress": "Курск, Вокзальная улица, 1",
+   "categories": [
+    "Ателье по пошиву одежды",
+    "меховое ателье",
+    "кожевенная мастерская"
+   ],
+   "phones": [
+    "+7 (904) 522-99-28",
+    "+7 (910) 213-82-32"
+   ],
+   "rating": 4.1,
+   "reviews": 8,
+   "ratings": 11,
+   "hours": "пн-сб 09:00–17:00",
+   "socials": [],
+   "urls": [],
+   "coords": [
+    36.227097,
+    51.75084
+   ],
+   "query": "ателье",
+   "city": "8/kursk",
+   "emails": [],
+   "sites": [],
+   "has_site": false,
+   "site": "",
+   "yandex": "https://yandex.ru/maps/org/1697947713/",
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "201530681589",
@@ -6569,11 +6682,13 @@
    ],
    "query": "ателье",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/201530681589/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "30790865803",
@@ -6605,6 +6720,7 @@
    ],
    "query": "маникюр",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
@@ -6616,7 +6732,8 @@
      "url": "https://vk.ru/ideal_massage46",
      "title": "vk.ru/ideal_massage46"
     }
-   ]
+   ],
+   "email": ""
   },
   {
    "id": "229253044265",
@@ -6642,11 +6759,13 @@
    ],
    "query": "ателье",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/229253044265/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "30459632725",
@@ -6670,11 +6789,173 @@
    ],
    "query": "торты на заказ",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/30459632725/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
+  },
+  {
+   "id": "75731944929",
+   "name": "Ателье",
+   "address": "Никитская ул., 2",
+   "fullAddress": "Курск, Никитская улица, 2",
+   "categories": [
+    "Ателье по пошиву одежды",
+    "ремонт одежды"
+   ],
+   "phones": [
+    "+7 (920) 267-37-78"
+   ],
+   "rating": 4.3,
+   "reviews": 3,
+   "ratings": 6,
+   "hours": "пн-пт 09:00–18:00",
+   "socials": [],
+   "urls": [],
+   "coords": [
+    36.189747,
+    51.755289
+   ],
+   "query": "ателье",
+   "city": "8/kursk",
+   "emails": [],
+   "sites": [],
+   "has_site": false,
+   "site": "",
+   "yandex": "https://yandex.ru/maps/org/75731944929/",
+   "contacts": [],
+   "email": ""
+  },
+  {
+   "id": "1016993974",
+   "name": "Батист",
+   "address": "ул. 50 лет Октября, 98",
+   "fullAddress": "Курск, улица 50 лет Октября, 98",
+   "categories": [
+    "Ателье по пошиву одежды",
+    "ремонт одежды",
+    "меховое ателье"
+   ],
+   "phones": [
+    "+7 (908) 121-79-44"
+   ],
+   "rating": 3.9,
+   "reviews": 3,
+   "ratings": 11,
+   "hours": "ежедневно, 10:30–18:00",
+   "socials": [],
+   "urls": [],
+   "coords": [
+    36.145938,
+    51.739663
+   ],
+   "query": "ателье",
+   "city": "8/kursk",
+   "emails": [],
+   "sites": [],
+   "has_site": false,
+   "site": "",
+   "yandex": "https://yandex.ru/maps/org/1016993974/",
+   "contacts": [],
+   "email": ""
+  },
+  {
+   "id": "1728629708",
+   "name": "Ателье",
+   "address": "ул. Карла Маркса, 17",
+   "fullAddress": "Курск, улица Карла Маркса, 17",
+   "categories": [
+    "Ателье по пошиву одежды",
+    "ремонт одежды"
+   ],
+   "phones": [
+    "+7 (4712) 70-18-32"
+   ],
+   "rating": 2.6,
+   "reviews": 3,
+   "ratings": 10,
+   "hours": "пн-пт 09:30–18:00, сб 09:30–15:00",
+   "socials": [],
+   "urls": [],
+   "coords": [
+    36.192482,
+    51.751155
+   ],
+   "query": "ателье",
+   "city": "8/kursk",
+   "emails": [],
+   "sites": [],
+   "has_site": false,
+   "site": "",
+   "yandex": "https://yandex.ru/maps/org/1728629708/",
+   "contacts": [],
+   "email": ""
+  },
+  {
+   "id": "94429730106",
+   "name": "Окрыленность",
+   "address": "ул. Радищева, 105",
+   "fullAddress": "Курск, улица Радищева, 105",
+   "categories": [
+    "Ателье по пошиву одежды",
+    "меховое ателье"
+   ],
+   "phones": [
+    "+7 (919) 172-07-30",
+    "+7 (951) 313-71-68"
+   ],
+   "rating": 4.2,
+   "reviews": 2,
+   "ratings": 5,
+   "hours": "пн-пт 10:00–19:00",
+   "socials": [],
+   "urls": [],
+   "coords": [
+    36.190499,
+    51.747154
+   ],
+   "query": "ателье",
+   "city": "8/kursk",
+   "emails": [],
+   "sites": [],
+   "has_site": false,
+   "site": "",
+   "yandex": "https://yandex.ru/maps/org/94429730106/",
+   "contacts": [],
+   "email": ""
+  },
+  {
+   "id": "167651574564",
+   "name": "Ателье",
+   "address": "ул. Кирова, 4",
+   "fullAddress": "Курск, улица Кирова, 4",
+   "categories": [
+    "Ремонт одежды",
+    "ателье по пошиву одежды"
+   ],
+   "phones": [],
+   "rating": 3.9,
+   "reviews": 2,
+   "ratings": 3,
+   "hours": "пн-пт 10:00–15:30",
+   "socials": [],
+   "urls": [],
+   "coords": [
+    36.191235,
+    51.734296
+   ],
+   "query": "ателье",
+   "city": "8/kursk",
+   "emails": [],
+   "sites": [],
+   "has_site": false,
+   "site": "",
+   "yandex": "https://yandex.ru/maps/org/167651574564/",
+   "contacts": [],
+   "email": ""
   },
   {
    "id": "81235109547",
@@ -6700,11 +6981,13 @@
    ],
    "query": "ателье",
    "city": "8/kursk",
+   "emails": [],
    "sites": [],
    "has_site": false,
    "site": "",
    "yandex": "https://yandex.ru/maps/org/81235109547/",
-   "contacts": []
+   "contacts": [],
+   "email": ""
   }
  ]
 }
