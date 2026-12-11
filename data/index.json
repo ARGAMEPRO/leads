@@ -1,10 +1,17 @@
 {
  "cities": [
   {
+   "slug": "belgorod",
+   "name": "Белгород",
+   "count": 849,
+   "updated": "2026-12-12",
+   "file": "belgorod.json"
+  },
+  {
    "slug": "kursk",
    "name": "Курск",
-   "count": 858,
-   "updated": "2026-11-29",
+   "count": 970,
+   "updated": "2026-12-12",
    "file": "kursk.json"
   }
  ]
