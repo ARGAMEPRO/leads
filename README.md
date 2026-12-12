@@ -8,14 +8,14 @@
 | Город | Всего | Без сайта |
 |---|---|---|
 | Курск | 970 | 423 |
-| Белгород | 849 | 327 |
+| Смоленск | 849 | 327 |
 
 ## Как обновить базу
 
 ```bash
 python3 parser.py --city 8/kursk --city-name "Курск" --city-slug kursk \
   --queries-file queries-kursk.txt --limit 350
-python3 parser.py --city 12/belgorod --city-name "Белгород" --city-slug belgorod \
+python3 parser.py --city 12/smolensk --city-name "Смоленск" --city-slug smolensk \
   --queries-file queries-belgorod.txt --limit 350
 ```
 

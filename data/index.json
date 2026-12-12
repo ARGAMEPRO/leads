@@ -1,11 +1,11 @@
 {
  "cities": [
   {
-   "slug": "belgorod",
-   "name": "Белгород",
+   "slug": "smolensk",
+   "name": "Смоленск",
    "count": 849,
    "updated": "2026-12-12",
-   "file": "belgorod.json"
+   "file": "smolensk.json"
   },
   {
    "slug": "kursk",
