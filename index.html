@@ -26,51 +26,69 @@
   </div>
 </header>
 
-<main>
-  <section class="wrap intro">
-    <p class="eyebrow">клиенты · база без сайта</p>
-    <h1>Введите город и <span class="hand">получите список</span></h1>
-    <p>Места, у которых в карточке на Яндекс Картах нет сайта: кофейни, кондитерские,
-      пекарни, парикмахерские, мастерские. Курск и Смоленск. С телефоном, часами работы и соцсетями.</p>
+<main class="wrap app">
+  <aside class="side">
+    <div class="side-head">
+      <p class="eyebrow">клиенты · база без сайта</p>
+      <h1>Лиды <span class="hand">рядом</span></h1>
+      <p>Места без своего сайта: кофейни, пекарни, салоны, мастерские. Данные из Яндекс Карт.</p>
+    </div>
 
-    <form class="search" id="search-form">
-      <div class="search-row">
-        <label class="field">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <input id="city" type="text" placeholder="Город, например Курск" list="city-list" autocomplete="off">
-          <datalist id="city-list"></datalist>
-        </label>
-        <select id="sort" aria-label="Сортировка">
-          <option value="reviews">Сначала с отзывами</option>
-          <option value="rating">Сначала с рейтингом</option>
-          <option value="name">По названию</option>
-          <option value="category">По категории</option>
-        </select>
-        <button class="btn btn-main" type="submit">Показать</button>
-      </div>
-      <p class="hint">Данные из карточек Яндекс Карт: <b>сайт, телефон, часы, соцсети, рейтинг</b>.
-        База собирается парсером и обновляется запуском скрипта.</p>
+    <form class="side-form" id="search-form">
+      <label class="field">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="city" type="text" placeholder="Город" list="city-list" autocomplete="off">
+        <datalist id="city-list"></datalist>
+      </label>
+      <button class="btn btn-main" type="submit">Показать</button>
     </form>
 
     <div class="status" id="status"><span class="spinner"></span><span id="status-text">Загружаю базу…</span></div>
     <div class="error" id="error"></div>
 
     <div class="stats" id="stats" hidden>
-      <div class="stat"><b id="s-total">0</b><span>всего мест</span></div>
+      <div class="stat"><b id="s-total">0</b><span>в выборке</span></div>
       <div class="stat"><b id="s-nosite">0</b><span>без сайта</span></div>
       <div class="stat"><b id="s-phone">0</b><span>с телефоном</span></div>
       <div class="stat"><b id="s-sent">0</b><span>отправлено</span></div>
     </div>
 
-    <div class="toolbar">
+    <div class="side-block">
+      <p class="side-label">Сайт</p>
+      <div class="filters filters-site" id="site-filters"></div>
+    </div>
+
+    <div class="side-block">
+      <p class="side-label">Отправка</p>
+      <div class="filters filters-status" id="status-filters"></div>
+    </div>
+
+    <div class="side-block">
+      <p class="side-label">Категории</p>
+      <div class="filters filters-cat" id="filters"></div>
+    </div>
+
+    <div class="side-block">
+      <p class="side-label">Сортировка</p>
+      <select id="sort" class="side-sort" aria-label="Сортировка">
+        <option value="reviews">Сначала с отзывами</option>
+        <option value="rating">Сначала с рейтингом</option>
+        <option value="name">По названию</option>
+        <option value="category">По категории</option>
+      </select>
+    </div>
+
+    <p class="side-note">Данные из карточек Яндекс Карт. Сайт проверяется по домену: соцсети и taplink считаются как «без сайта».</p>
+  </aside>
+
+  <section class="content">
+    <div class="content-bar">
       <label class="field field-sm">
         <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         <input id="q" type="text" placeholder="Поиск по названию или адресу" autocomplete="off">
       </label>
-      <div class="filters filters-site" id="site-filters"></div>
-      <div class="filters filters-status" id="status-filters"></div>
+      <p class="found" id="found">0 мест</p>
     </div>
-    <div class="filters" id="filters"></div>
     <div class="results" id="results"></div>
     <div class="more" id="more-wrap" hidden><button class="btn btn-ghost" id="more">Показать ещё</button></div>
   </section>

@@ -4,8 +4,47 @@
 
   var PAGE = 45;
   var DATA = 'data/';
-  var state = { items: [], shown: PAGE, cat: 'all', city: '', manifest: [], filter: 'all', site: 'all', query: '' };
+  var state = { items: [], shown: PAGE, cat: 'all', city: '', manifest: [], filter: 'all', site: 'no', query: '' };
   var SENT_KEY = 'leads:sent';
+  var PAGE = 45;
+
+  // категории, которые не нужны в базе
+  var EXCLUDE = ['ателье','пошив одежды','ремонт одежды','ветеринар','ветклиник','оптик','зоомагазин','магазин одежды','магазины одежды'];
+
+  // соцсети, taplink и агрегаторы не считаются своим сайтом
+  var NOT_SITE = ['vk.com','vk.ru','vk.link','instagram.com','taplink.cc','dikidi.net','dikidi.ru','linktr.ee','wa.me','t.me','ok.ru','youtube.com','youtu.be','google.com','2gis.ru','2gis.com'];
+
+  function siteHost(url) {
+    try { return String(url || '').replace(/^https?:\/\//,'').replace(/^www\./,'').split('/')[0].toLowerCase(); }
+    catch (e) { return ''; }
+  }
+  function isRealSite(url) {
+    var host = siteHost(url);
+    if (!host) return false;
+    return !NOT_SITE.some(function (d) { return host === d || host.endsWith('.' + d); });
+  }
+  function prepareItems(items) {
+    var seen = {};
+    var out = [];
+    (items || []).forEach(function (x) {
+      var cats = (x.categories || []).map(function (c) { return String(c || '').toLowerCase(); });
+      if (cats.some(function (c) { return EXCLUDE.some(function (e) { return c.indexOf(e) !== -1; }); })) return;
+      if (x.has_site && !isRealSite(x.site)) {
+        if (x.site) {
+          x.contacts = (x.contacts || []).concat([{ type: 'link', label: 'Ссылка', url: x.site, title: x.site }]);
+        }
+        x.has_site = false;
+        x.site = '';
+        x.social_only = true;
+      }
+      if (!x.has_site) x.site = '';
+      var key = normalizeName(x.name) + '|' + normalizeName(x.address || '');
+      var prev = seen[key];
+      if (!prev || (x.reviews || 0) > (prev.reviews || 0)) seen[key] = x;
+    });
+    Object.keys(seen).forEach(function (k) { out.push(seen[k]); });
+    return out;
+  }
 
   function readSent() {
     try { return JSON.parse(localStorage.getItem(SENT_KEY) || '{}') || {}; } catch (e) { return {}; }
@@ -126,9 +165,11 @@
 
     var done = isSent(x) ? ' on' : '';
     var site = x.has_site ? ' lead-site' : '';
+    var tagText = x.has_site ? 'сайт есть' : (x.social_only ? 'только соцсеть' : 'нет сайта');
+    var tagClass = x.has_site ? ' tag-site' : (x.social_only ? ' tag-social' : '');
 
     return '<article class="lead' + done + site + '" data-id="' + esc(x.id) + '">' +
-      '<div class="lead-top"><h3>' + esc(x.name) + '</h3><span class="tag' + (x.has_site ? ' tag-site' : '') + '">' + (x.has_site ? 'сайт есть' : 'нет сайта') + '</span></div>' +
+      '<div class="lead-top"><h3>' + esc(x.name) + '</h3><span class="tag' + tagClass + '">' + tagText + '</span></div>' +
       '<div class="lead-meta"><span class="cat">' + esc((x.categories || [])[0] || '') + '</span>' + rating + '</div>' +
       '<div class="rows">' + rows.join('') + '</div>' +
       (contacts ? '<div class="contacts">' + contacts + '</div>' : '') +
@@ -145,12 +186,14 @@
     var box = el('results');
 
     el('stats').hidden = false;
-    el('s-total').textContent = state.items.length;
+    el('s-total').textContent = list.length;
     var noSite = el('s-nosite') || el('s-social');
-    if (noSite) noSite.textContent = state.items.filter(function (x) { return !x.has_site; }).length;
-    el('s-phone').textContent = state.items.filter(function (x) { return x.phones && x.phones.length; }).length;
+    if (noSite) noSite.textContent = list.filter(function (x) { return !x.has_site; }).length;
+    el('s-phone').textContent = list.filter(function (x) { return x.phones && x.phones.length; }).length;
     var sentEl = el('s-sent') || el('s-cats');
-    if (sentEl) sentEl.textContent = state.items.filter(isSent).length;
+    if (sentEl) sentEl.textContent = list.filter(isSent).length;
+    var found = el('found');
+    if (found) found.textContent = list.length + ' ' + plural(list.length, ['место','места','мест']);
 
     if (!list.length) {
       box.innerHTML = '<div class="empty">Ничего не нашлось. Смените категорию.</div>';
@@ -169,29 +212,26 @@
       if (!c) return;
       counts[c] = (counts[c] || 0) + 1;
     });
-    var chips = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a]; }).slice(0, 12);
-    var html = '<button class="chip on" data-cat="all">все <i>' + state.items.length + '</i></button>';
+    var chips = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a]; }).slice(0, 16);
+    var html = '<button class="chip' + (state.cat === 'all' ? ' on' : '') + '" data-cat="all">все <i>' + state.items.length + '</i></button>';
     chips.forEach(function (c) {
-      html += '<button class="chip" data-cat="' + esc(c) + '">' + esc(c) + ' <i>' + counts[c] + '</i></button>';
+      html += '<button class="chip' + (state.cat === c ? ' on' : '') + '" data-cat="' + esc(c) + '">' + esc(c) + ' <i>' + counts[c] + '</i></button>';
     });
     html += '<button class="chip chip-csv" id="csv">Скачать CSV</button>';
 
-    var sites = '<button class="chip on" data-site="all">все</button>' +
-      '<button class="chip" data-site="no">без сайта <i>' + state.items.filter(function (x) { return !x.has_site; }).length + '</i></button>' +
-      '<button class="chip" data-site="yes">с сайтом <i>' + state.items.filter(function (x) { return x.has_site; }).length + '</i></button>';
+    var sites = '<button class="chip' + (state.site === 'all' ? ' on' : '') + '" data-site="all">все <i>' + state.items.length + '</i></button>' +
+      '<button class="chip' + (state.site === 'no' ? ' on' : '') + '" data-site="no">без сайта <i>' + state.items.filter(function (x) { return !x.has_site; }).length + '</i></button>' +
+      '<button class="chip' + (state.site === 'yes' ? ' on' : '') + '" data-site="yes">с сайтом <i>' + state.items.filter(function (x) { return x.has_site; }).length + '</i></button>';
     var siteBox = el('site-filters');
     if (siteBox) siteBox.innerHTML = sites;
-    state.site = 'all';
 
-    var status = '<button class="chip" data-filter="all">все</button>' +
-      '<button class="chip on" data-filter="unsent">не отправлено <i>' + state.items.filter(function (x) { return !isSent(x); }).length + '</i></button>' +
-      '<button class="chip" data-filter="sent">отправлено <i>' + state.items.filter(isSent).length + '</i></button>';
+    var status = '<button class="chip' + (state.filter === 'all' ? ' on' : '') + '" data-filter="all">все</button>' +
+      '<button class="chip' + (state.filter === 'unsent' ? ' on' : '') + '" data-filter="unsent">не отправлено <i>' + state.items.filter(function (x) { return !isSent(x); }).length + '</i></button>' +
+      '<button class="chip' + (state.filter === 'sent' ? ' on' : '') + '" data-filter="sent">отправлено <i>' + state.items.filter(isSent).length + '</i></button>';
 
     el('filters').innerHTML = html;
     var sf = el('status-filters');
     if (sf) sf.innerHTML = status;
-    state.cat = 'all';
-    state.filter = 'unsent';
   }
 
   function downloadCsv() {
@@ -236,7 +276,7 @@
 
     fetchJson(DATA + city.file).then(function (data) {
       state.city = data.city;
-      state.items = data.items || [];
+      state.items = prepareItems(data.items || []);
       state.shown = PAGE;
       el('city').value = data.city;
       setStatus('');

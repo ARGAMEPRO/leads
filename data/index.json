@@ -1,11 +1,18 @@
 {
  "cities": [
   {
-   "slug": "smolensk",
-   "name": "Смоленск",
-   "count": 849,
-   "updated": "2026-12-12",
-   "file": "smolensk.json"
+   "slug": "belgorod",
+   "name": "Белгород",
+   "count": 729,
+   "updated": "2026-12-13",
+   "file": "belgorod.json"
+  },
+  {
+   "slug": "voronezh",
+   "name": "Воронеж",
+   "count": 799,
+   "updated": "2026-12-13",
+   "file": "voronezh.json"
   },
   {
    "slug": "kursk",
@@ -13,6 +20,13 @@
    "count": 970,
    "updated": "2026-12-12",
    "file": "kursk.json"
+  },
+  {
+   "slug": "smolensk",
+   "name": "Смоленск",
+   "count": 849,
+   "updated": "2026-12-12",
+   "file": "smolensk.json"
   }
  ]
 }
