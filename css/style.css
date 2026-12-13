@@ -277,3 +277,11 @@ select option{background:#101014}
 .side .chip-csv{margin-left:0;width:100%;justify-content:center}
 .side .filters-cat{max-height:none}
 .tag-social{border-color:rgba(217,194,74,.4);color:#d9c24a}
+
+/* шире сетка лидов, настройки ближе к левому краю */
+.app{width:100%;max-width:none;padding:20px clamp(12px,2vw,28px) 0;grid-template-columns:310px minmax(0,1fr);gap:22px}
+.content .results{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:1500px){.content .results{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:1240px){.content .results{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:1000px){.content .results{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:700px){.content .results{grid-template-columns:1fr}}

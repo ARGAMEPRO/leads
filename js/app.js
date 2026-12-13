@@ -2,11 +2,11 @@
 (function () {
   'use strict';
 
-  var PAGE = 45;
+  var PAGE = 48;
   var DATA = 'data/';
   var state = { items: [], shown: PAGE, cat: 'all', city: '', manifest: [], filter: 'all', site: 'no', query: '' };
   var SENT_KEY = 'leads:sent';
-  var PAGE = 45;
+  var PAGE = 48;
 
   // категории, которые не нужны в базе
   var EXCLUDE = ['ателье','пошив одежды','ремонт одежды','ветеринар','ветклиник','оптик','зоомагазин','магазин одежды','магазины одежды'];
