@@ -374,3 +374,4 @@ select option{background:#101014}
   .sort-dir{background:rgba(255,255,255,.08);color:var(--tx)}
   .sort-dir:hover{background:rgba(255,255,255,.16)}
 }
+.tag-verified{border-color:rgba(143,184,255,.4);color:#8fb8ff}

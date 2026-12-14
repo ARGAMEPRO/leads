@@ -22,6 +22,8 @@ import time
 import urllib.parse
 import urllib.request
 
+import sources
+
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 BASE = "https://yandex.ru/maps"
@@ -227,7 +229,28 @@ def main():
     ap.add_argument("--refresh", action="store_true", help="не использовать кэш карточек")
     ap.add_argument("--with-site", action="store_true", help="устарело, сайты сохраняются всегда")
     ap.add_argument("--only-no-site", action="store_true", help="в файл писать только организации без сайта")
+    ap.add_argument("--sources", default="yandex,2gis,google",
+                    help="источники через запятую: yandex,2gis,google")
+    ap.add_argument("--2gis-key", dest="key_2gis", default=os.environ.get("TWOGIS_KEY", ""),
+                    help="ключ каталога 2ГИС или env TWOGIS_KEY")
+    ap.add_argument("--google-key", dest="key_google", default=os.environ.get("GOOGLE_MAPS_KEY", ""),
+                    help="ключ Google Places API или env GOOGLE_MAPS_KEY")
     args = ap.parse_args()
+
+    src_list = [x.strip().lower() for x in args.sources.split(",") if x.strip()]
+    use_yandex = "yandex" in src_list
+    use_2gis = "2gis" in src_list
+    use_google = "google" in src_list
+    if not use_yandex and not (use_2gis or use_google):
+        log("нет источников: включите yandex, 2gis или google")
+        return
+    if use_2gis and not args.key_2gis:
+        log("2ГИС: нет ключа (--2gis-key или TWOGIS_KEY), источник пропущен")
+    if use_google and not args.key_google:
+        log("Google: нет ключа (--google-key или GOOGLE_MAPS_KEY), источник пропущен")
+    if not (use_yandex or (use_2gis and args.key_2gis) or (use_google and args.key_google)):
+        log("нет доступных источников: добавьте ключ 2ГИС или Google либо включите yandex")
+        return
 
     if args.queries_file:
         with open(args.queries_file, encoding="utf-8") as fh:
@@ -238,7 +261,7 @@ def main():
 
     found = []
     seen = set()
-    for query in args.queries:
+    for query in (args.queries if use_yandex else []):
         url = search_url(args.city, query)
         try:
             text = fetch(url)
@@ -300,6 +323,18 @@ def main():
             continue
         org["yandex"] = org_url(org["id"])
         leads.append(org)
+
+    for lead in leads:
+        lead.setdefault("sources", ["yandex"])
+        lead.setdefault("source_ids", {}).setdefault("yandex", str(lead.get("id", "")))
+
+    # 2ГИС и Google: собираем параллельно и сверяем с Яндексом
+    if (use_2gis and args.key_2gis) or (use_google and args.key_google):
+        log("сверяю с 2ГИС и Google…")
+        external = sources.collect(args.queries, args.city_name, use_2gis, use_google,
+                                   args.key_2gis, args.key_google, log=log)
+        leads = sources.merge(leads, external)
+        log(f"после сверки: {len(leads)} организаций")
 
     # одна организация могла прийти из нескольких запросов с разными id
     unique = {}

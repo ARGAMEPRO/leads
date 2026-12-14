@@ -50,7 +50,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1015024139/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "122973494087",
@@ -109,7 +114,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/122973494087/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1021889570",
@@ -170,7 +180,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1021889570/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "21896874887",
@@ -240,7 +255,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/21896874887/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "150580869650",
@@ -336,7 +356,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/150580869650/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "21618012094",
@@ -417,7 +442,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/21618012094/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1361623976",
@@ -466,7 +496,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1361623976/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "149212671434",
@@ -537,7 +572,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/149212671434/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "239688636830",
@@ -639,7 +679,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/239688636830/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1671492968",
@@ -699,7 +744,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1671492968/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "68819320471",
@@ -803,7 +853,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/68819320471/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "223742619097",
@@ -885,7 +940,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/223742619097/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "102970531615",
@@ -958,7 +1018,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/102970531615/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1337567415",
@@ -1040,7 +1105,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1337567415/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "166719257354",
@@ -1098,7 +1168,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/166719257354/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1058191119",
@@ -1170,7 +1245,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1058191119/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "196518596709",
@@ -1229,7 +1309,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/196518596709/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "2611239484",
@@ -1300,7 +1385,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/2611239484/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "52325215037",
@@ -1392,7 +1482,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/52325215037/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "114616330431",
@@ -1463,7 +1558,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/114616330431/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1108748099",
@@ -1534,7 +1634,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1108748099/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "91007009066",
@@ -1580,7 +1685,12 @@
      "title": "@kuramaramen"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "170371608250",
@@ -1640,7 +1750,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/170371608250/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1039295711",
@@ -1732,7 +1847,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1039295711/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "159331733409",
@@ -1793,7 +1913,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/159331733409/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "109134127654",
@@ -1878,7 +2003,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/109134127654/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1279208970",
@@ -1940,7 +2070,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1279208970/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1171184281",
@@ -2013,7 +2148,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1171184281/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "191883074631",
@@ -2074,7 +2214,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/191883074631/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "182929193677",
@@ -2146,7 +2291,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/182929193677/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "224233906698",
@@ -2217,7 +2367,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/224233906698/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "239190221467",
@@ -2264,7 +2419,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/239190221467/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "93053189533",
@@ -2346,7 +2506,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/93053189533/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "152154295494",
@@ -2428,7 +2593,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/152154295494/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1021161183",
@@ -2488,7 +2658,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1021161183/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "86477175934",
@@ -2537,7 +2712,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/86477175934/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "196371989690",
@@ -2597,7 +2777,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/196371989690/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "76127537469",
@@ -2689,7 +2874,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/76127537469/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1732891948",
@@ -2751,7 +2941,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1732891948/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "30998343809",
@@ -2812,7 +3007,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/30998343809/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "221286592668",
@@ -2862,7 +3062,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/221286592668/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "223098522832",
@@ -2944,7 +3149,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/223098522832/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "25408954832",
@@ -3026,7 +3236,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/25408954832/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "110728426482",
@@ -3097,7 +3312,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/110728426482/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "5727814291",
@@ -3154,7 +3374,12 @@
      "title": "vk.ru/ulethaicafe"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "15621428281",
@@ -3237,7 +3462,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/15621428281/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "146810847394",
@@ -3309,7 +3539,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/146810847394/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "177022411868",
@@ -3359,7 +3594,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/177022411868/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1355153513",
@@ -3420,7 +3660,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1355153513/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "202749048789",
@@ -3455,7 +3700,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/202749048789/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "157181410848",
@@ -3515,7 +3765,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/157181410848/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1213793390",
@@ -3587,7 +3842,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1213793390/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "217709933684",
@@ -3668,7 +3928,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/217709933684/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "164007763810",
@@ -3749,7 +4014,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/164007763810/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "179953687466",
@@ -3818,7 +4088,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/179953687466/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1100966392",
@@ -3888,7 +4163,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1100966392/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "98418025872",
@@ -3947,7 +4227,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/98418025872/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1388946117",
@@ -3987,7 +4272,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/1388946117/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "47685647005",
@@ -4046,7 +4336,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/47685647005/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "15921430280",
@@ -4105,7 +4400,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/15921430280/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1152797011",
@@ -4178,7 +4478,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1152797011/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "151104924458",
@@ -4225,7 +4530,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/151104924458/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1056657616",
@@ -4275,7 +4585,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1056657616/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "213248387699",
@@ -4326,7 +4641,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/213248387699/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "229566177109",
@@ -4395,7 +4715,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/229566177109/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "219417944033",
@@ -4465,7 +4790,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/219417944033/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "103174057698",
@@ -4525,7 +4855,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/103174057698/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1016649336",
@@ -4558,7 +4893,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1016649336/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1008587031",
@@ -4641,7 +4981,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1008587031/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1070760679",
@@ -4712,7 +5057,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1070760679/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "181705814393",
@@ -4773,7 +5123,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/181705814393/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1918448942",
@@ -4824,7 +5179,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1918448942/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "22495072092",
@@ -4896,7 +5256,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/22495072092/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "191693475682",
@@ -4968,7 +5333,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/191693475682/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "2754958143",
@@ -5015,7 +5385,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/2754958143/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1760698153",
@@ -5072,7 +5447,12 @@
      "title": "vk.ru/vag36x"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1112291788",
@@ -5143,7 +5523,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1112291788/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "79689847960",
@@ -5193,7 +5578,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/79689847960/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "179430775448",
@@ -5253,7 +5643,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/179430775448/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "98036498991",
@@ -5314,7 +5709,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/98036498991/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "73652813242",
@@ -5384,7 +5784,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/73652813242/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "56007201126",
@@ -5455,7 +5860,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/56007201126/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "219103668038",
@@ -5527,7 +5937,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/219103668038/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "221282835429",
@@ -5609,7 +6024,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/221282835429/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "36713799880",
@@ -5701,7 +6121,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/36713799880/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "39965968976",
@@ -5769,7 +6194,12 @@
      "title": "vk.ru/ptichka.coffee"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "194301779893",
@@ -5840,7 +6270,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/194301779893/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "61264885208",
@@ -5908,7 +6343,12 @@
      "title": "vk.ru/dzenvoronezh"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "34700091638",
@@ -5965,7 +6405,12 @@
      "title": "vk.ru/seven_cafes"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "74747749525",
@@ -6025,7 +6470,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/74747749525/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "59918681556",
@@ -6105,7 +6555,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/59918681556/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "85641683632",
@@ -6165,7 +6620,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/85641683632/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1003953817",
@@ -6218,7 +6678,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1003953817/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "181933515165",
@@ -6292,7 +6757,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/181933515165/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "122335252145",
@@ -6375,7 +6845,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/122335252145/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1006152090",
@@ -6468,7 +6943,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1006152090/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "124027389896",
@@ -6538,7 +7018,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/124027389896/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "237106032791",
@@ -6597,7 +7082,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/237106032791/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "98988683864",
@@ -6679,7 +7169,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/98988683864/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "45106733974",
@@ -6761,7 +7256,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/45106733974/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "207003704619",
@@ -6833,7 +7333,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/207003704619/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "243868135575",
@@ -6912,7 +7417,12 @@
      "title": "vk.ru/amur_nails_house"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "115678795457",
@@ -6944,7 +7454,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/115678795457/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "25999106844",
@@ -7014,7 +7529,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/25999106844/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "97782204985",
@@ -7087,7 +7607,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/97782204985/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "77748353364",
@@ -7157,7 +7682,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/77748353364/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "67711863485",
@@ -7240,7 +7770,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/67711863485/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "239935551710",
@@ -7311,7 +7846,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/239935551710/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "36842024660",
@@ -7382,7 +7922,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/36842024660/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "40483006512",
@@ -7442,7 +7987,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/40483006512/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "113531630605",
@@ -7513,7 +8063,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/113531630605/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "34592507049",
@@ -7573,7 +8128,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/34592507049/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "221092947447",
@@ -7620,7 +8180,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/221092947447/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "240232230356",
@@ -7678,7 +8243,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/240232230356/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "5472460768",
@@ -7747,7 +8317,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/5472460768/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "176644951506",
@@ -7827,7 +8402,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/176644951506/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "44039808090",
@@ -7898,7 +8478,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/44039808090/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "69084591000",
@@ -7991,7 +8576,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/69084591000/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "202270961946",
@@ -8073,7 +8663,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/202270961946/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "164046869379",
@@ -8120,7 +8715,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/164046869379/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1639933710",
@@ -8171,7 +8771,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1639933710/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "219892081978",
@@ -8220,7 +8825,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/219892081978/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "61412525941",
@@ -8269,7 +8879,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/61412525941/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1337847906",
@@ -8351,7 +8966,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1337847906/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "150479258473",
@@ -8411,7 +9031,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/150479258473/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "49006404905",
@@ -8459,7 +9084,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/49006404905/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1165154535",
@@ -8523,7 +9153,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1165154535/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "58773596381",
@@ -8572,7 +9207,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/58773596381/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "183651908662",
@@ -8643,7 +9283,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/183651908662/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1142606498",
@@ -8706,7 +9351,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1142606498/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "178060551129",
@@ -8789,7 +9439,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/178060551129/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "211112053379",
@@ -8837,7 +9492,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/211112053379/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "62918403412",
@@ -8919,7 +9579,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/62918403412/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "160783235743",
@@ -8979,7 +9644,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/160783235743/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1127368928",
@@ -9050,7 +9720,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1127368928/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "118328221052",
@@ -9120,7 +9795,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/118328221052/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "13662641065",
@@ -9180,7 +9860,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/13662641065/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "89343749222",
@@ -9262,7 +9947,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/89343749222/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1771391081",
@@ -9321,7 +10011,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1771391081/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1045959330",
@@ -9383,7 +10078,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1045959330/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1706604743",
@@ -9432,7 +10132,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1706604743/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "66929224900",
@@ -9502,7 +10207,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/66929224900/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "52267120547",
@@ -9584,7 +10294,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/52267120547/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "4763266060",
@@ -9668,7 +10383,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/4763266060/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "86845236284",
@@ -9713,7 +10433,12 @@
      "title": "max.ru/+79601387000"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "125346827521",
@@ -9818,7 +10543,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/125346827521/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "78210658540",
@@ -9889,7 +10619,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/78210658540/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "235478548835",
@@ -9962,7 +10697,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/235478548835/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "198309314482",
@@ -10019,7 +10759,12 @@
      "title": "vk.ru/coferoyal"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "17207559929",
@@ -10078,7 +10823,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/17207559929/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "8200111404",
@@ -10149,7 +10899,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/8200111404/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "68845001303",
@@ -10208,7 +10963,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/68845001303/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1056328012",
@@ -10244,7 +11004,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/1056328012/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "191348456806",
@@ -10315,7 +11080,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/191348456806/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1676099096",
@@ -10366,7 +11136,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1676099096/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "152788420153",
@@ -10415,7 +11190,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/152788420153/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "22899190497",
@@ -10446,7 +11226,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/22899190497/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "41901331434",
@@ -10528,7 +11313,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/41901331434/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "16284782141",
@@ -10577,7 +11367,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/16284782141/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1012058319",
@@ -10626,7 +11421,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1012058319/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "47646303506",
@@ -10672,7 +11472,12 @@
      "title": "@mayak_coffee"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1479596939",
@@ -10718,7 +11523,12 @@
      "title": "vk.ru/perfettocaffe"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1056788491",
@@ -10777,7 +11587,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1056788491/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1545435951",
@@ -10848,7 +11663,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1545435951/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "209951567784",
@@ -10940,7 +11760,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/209951567784/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "109984382439",
@@ -11021,7 +11846,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/109984382439/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "184113482206",
@@ -11099,7 +11929,12 @@
      "title": "max.ru/u/f9LHodD0cOLhPlnxb1-FalaHdB3tvQP7Th5JtZnZqvNt7VAxjqtJ66V90O0"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "123045181207",
@@ -11145,7 +11980,12 @@
      "title": "vk.ru/o.coffee36"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1019635292",
@@ -11206,7 +12046,12 @@
      "title": "vk.ru/nakazarmennom"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "53373705264",
@@ -11238,7 +12083,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/53373705264/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1203350549",
@@ -11304,7 +12154,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1203350549/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "157903820078",
@@ -11353,7 +12208,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/157903820078/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1286045357",
@@ -11420,7 +12280,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1286045357/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1704513564",
@@ -11456,7 +12321,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/1704513564/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "189721083802",
@@ -11503,7 +12373,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/189721083802/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "145115350424",
@@ -11587,7 +12462,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/145115350424/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "56794916455",
@@ -11658,7 +12538,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/56794916455/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "217593457162",
@@ -11718,7 +12603,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/217593457162/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1230594192",
@@ -11778,7 +12668,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1230594192/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "40673104734",
@@ -11828,7 +12723,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/40673104734/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1611762070",
@@ -11888,7 +12788,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1611762070/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "216792519936",
@@ -11958,7 +12863,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/216792519936/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "205015811262",
@@ -12025,7 +12935,12 @@
      "title": "vk.ru/varinamam"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1339758924",
@@ -12107,7 +13022,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1339758924/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "30157940853",
@@ -12143,7 +13063,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/30157940853/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "17443962766",
@@ -12188,7 +13113,12 @@
      "title": "vk.ru/limevrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "243241181449",
@@ -12258,7 +13188,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/243241181449/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "96792667614",
@@ -12309,7 +13244,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/96792667614/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1021554938",
@@ -12382,7 +13322,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1021554938/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "121751780157",
@@ -12454,7 +13399,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/121751780157/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "168921502242",
@@ -12525,7 +13475,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/168921502242/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "75803564499",
@@ -12585,7 +13540,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/75803564499/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "173264016520",
@@ -12634,7 +13594,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/173264016520/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1807184016",
@@ -12668,7 +13633,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/1807184016/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1233334302",
@@ -12744,7 +13714,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1233334302/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "38316311925",
@@ -12815,7 +13790,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/38316311925/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "137362215231",
@@ -12875,7 +13855,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/137362215231/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "150101622897",
@@ -12946,7 +13931,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/150101622897/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1099318244",
@@ -13007,7 +13997,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1099318244/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "214887265227",
@@ -13091,7 +14086,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/214887265227/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "136075003605",
@@ -13152,7 +14152,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/136075003605/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "233790800142",
@@ -13231,7 +14236,12 @@
      "title": "vk.ru/club88474907"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "67250755213",
@@ -13278,7 +14288,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/67250755213/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "15809709309",
@@ -13333,7 +14348,12 @@
      "title": "@penkavrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "15023463530",
@@ -13377,7 +14397,12 @@
      "title": "www.youtube.com/@UChDvsTIlorYwsXUu04n9xOQ"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "240177962822",
@@ -13447,7 +14472,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/240177962822/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "181540519257",
@@ -13507,7 +14537,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/181540519257/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1392479575",
@@ -13576,7 +14611,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1392479575/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "195387675457",
@@ -13647,7 +14687,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/195387675457/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "143477172326",
@@ -13718,7 +14763,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/143477172326/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1716875837",
@@ -13766,7 +14816,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1716875837/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1118989046",
@@ -13837,7 +14892,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1118989046/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "206186033972",
@@ -13897,7 +14957,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/206186033972/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "42810446571",
@@ -13946,7 +15011,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/42810446571/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "218305506759",
@@ -14050,7 +15120,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/218305506759/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "166580805708",
@@ -14095,7 +15170,12 @@
      "title": "++7(920)-514-22-52"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "154390937260",
@@ -14143,7 +15223,12 @@
      "title": "vk.ru/mydrive36"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "231574480610",
@@ -14203,7 +15288,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/231574480610/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "205419392431",
@@ -14287,7 +15377,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/205419392431/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "211558560470",
@@ -14337,7 +15432,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/211558560470/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "64805511113",
@@ -14387,7 +15487,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/64805511113/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "243612699661",
@@ -14446,7 +15551,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/243612699661/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "30429666379",
@@ -14478,7 +15588,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/30429666379/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "202157529608",
@@ -14560,7 +15675,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/202157529608/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "29405736078",
@@ -14630,7 +15750,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/29405736078/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "109190112884",
@@ -14677,7 +15802,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/109190112884/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "223281280596",
@@ -14759,7 +15889,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/223281280596/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "18510804543",
@@ -14794,7 +15929,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/18510804543/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1250025901",
@@ -14865,7 +16005,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1250025901/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "15654395245",
@@ -14934,7 +16079,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/15654395245/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "17930109871",
@@ -15018,7 +16168,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/17930109871/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "21022670732",
@@ -15078,7 +16233,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/21022670732/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1689032662",
@@ -15124,7 +16284,12 @@
      "title": "vk.ru/club225477795"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "164445498692",
@@ -15175,7 +16340,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/164445498692/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "88720811359",
@@ -15245,7 +16415,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/88720811359/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1118133655",
@@ -15326,7 +16501,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1118133655/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "65313747933",
@@ -15397,7 +16577,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/65313747933/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "39881684794",
@@ -15467,7 +16652,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/39881684794/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "233732480907",
@@ -15527,7 +16717,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/233732480907/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1280365198",
@@ -15561,7 +16756,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/1280365198/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "3630845232",
@@ -15618,7 +16818,12 @@
      "title": "vk.ru/schwarzbrot_vrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1270393396",
@@ -15698,7 +16903,12 @@
      "title": "max.ru/89304028544"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "133836907314",
@@ -15764,7 +16974,12 @@
      "title": "vk.ru/inachevoronezh36"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "180396495108",
@@ -15846,7 +17061,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/180396495108/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "192011593182",
@@ -15880,7 +17100,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/192011593182/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "93317865990",
@@ -15950,7 +17175,12 @@
      "title": "vk.ru/prostomast36"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "217283543322",
@@ -15998,7 +17228,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/217283543322/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1577076172",
@@ -16057,7 +17292,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1577076172/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "231616171658",
@@ -16117,7 +17357,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/231616171658/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1205730525",
@@ -16177,7 +17422,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1205730525/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1095824486",
@@ -16228,7 +17478,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1095824486/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1294461685",
@@ -16260,7 +17515,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1294461685/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "14327357633",
@@ -16332,7 +17592,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/14327357633/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "60812430581",
@@ -16390,7 +17655,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/60812430581/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "197715221970",
@@ -16439,7 +17709,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/197715221970/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "198964031661",
@@ -16486,7 +17761,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/198964031661/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "203094402509",
@@ -16545,7 +17825,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/203094402509/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "72768299756",
@@ -16637,7 +17922,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/72768299756/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "26418434769",
@@ -16697,7 +17987,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/26418434769/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "62584921367",
@@ -16755,7 +18050,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/62584921367/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1264134343",
@@ -16813,7 +18113,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1264134343/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "34469144112",
@@ -16869,7 +18174,12 @@
      "title": "@yesclinicvrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "211145197486",
@@ -16948,7 +18258,12 @@
      "title": "vk.ru/ko_floristic_vrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "52605629104",
@@ -16979,7 +18294,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/52605629104/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "9760704719",
@@ -17071,7 +18391,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/9760704719/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1214662164",
@@ -17142,7 +18467,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1214662164/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "108976938477",
@@ -17212,7 +18542,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/108976938477/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1799495647",
@@ -17248,7 +18583,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/1799495647/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "26967937867",
@@ -17329,7 +18669,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/26967937867/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "46273079979",
@@ -17399,7 +18744,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/46273079979/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "142844450224",
@@ -17435,7 +18785,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/142844450224/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1331661623",
@@ -17507,7 +18862,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1331661623/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "123126037039",
@@ -17597,7 +18957,12 @@
      "title": "vk.ru/provolosy_vrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "144249651061",
@@ -17648,7 +19013,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/144249651061/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1314074908",
@@ -17696,7 +19066,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1314074908/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1085743099",
@@ -17733,7 +19108,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/1085743099/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "7400792276",
@@ -17814,7 +19194,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/7400792276/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1247244571",
@@ -17897,7 +19282,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1247244571/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "113307178778",
@@ -17946,7 +19336,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/113307178778/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "3954639935",
@@ -18017,7 +19412,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/3954639935/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "208692111350",
@@ -18052,7 +19452,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/208692111350/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "236446367308",
@@ -18132,7 +19537,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/236446367308/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1092575961",
@@ -18182,7 +19592,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1092575961/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1725268971",
@@ -18242,7 +19657,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1725268971/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "171250798037",
@@ -18289,7 +19709,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/171250798037/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "177701645504",
@@ -18371,7 +19796,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/177701645504/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1042165608",
@@ -18443,7 +19873,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1042165608/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1521903222",
@@ -18502,7 +19937,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1521903222/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "141952330425",
@@ -18570,7 +20010,12 @@
      "title": "vk.ru/tigerbarbershop36"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "23772382575",
@@ -18630,7 +20075,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/23772382575/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "128185194987",
@@ -18685,7 +20135,12 @@
      "title": "max.ru/id672209868308_biz"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "153484046510",
@@ -18766,7 +20221,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/153484046510/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "177367090466",
@@ -18846,7 +20306,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/177367090466/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "15965513170",
@@ -18928,7 +20393,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/15965513170/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1070349160",
@@ -18999,7 +20469,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1070349160/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1017284535",
@@ -19070,7 +20545,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1017284535/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "62132466959",
@@ -19141,7 +20621,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/62132466959/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "204931046013",
@@ -19189,7 +20674,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/204931046013/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1697693428",
@@ -19272,7 +20762,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1697693428/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "9679296434",
@@ -19354,7 +20849,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/9679296434/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "134362142056",
@@ -19400,7 +20900,12 @@
      "title": "vk.ru/marzipanvrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "52842089942",
@@ -19458,7 +20963,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/52842089942/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "26280747176",
@@ -19492,7 +21002,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/26280747176/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "67991072535",
@@ -19537,7 +21052,12 @@
      "title": "vk.ru/sever_korona_vrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "96081538437",
@@ -19598,7 +21118,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/96081538437/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "239408078791",
@@ -19658,7 +21183,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/239408078791/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "19790988919",
@@ -19741,7 +21271,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/19790988919/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "191778862791",
@@ -19797,7 +21332,12 @@
      "title": "+79009534144"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "90687133084",
@@ -19855,7 +21395,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/90687133084/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "244027498963",
@@ -19915,7 +21460,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/244027498963/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "24652399900",
@@ -19984,7 +21534,12 @@
      "title": "vk.ru/varinamam"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "204811314463",
@@ -20065,7 +21620,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/204811314463/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "74722285992",
@@ -20114,7 +21674,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/74722285992/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "141629988373",
@@ -20174,7 +21739,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/141629988373/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "103683952544",
@@ -20219,7 +21789,12 @@
      "title": "@newculturecoffee"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1069572467",
@@ -20279,7 +21854,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1069572467/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "233855515153",
@@ -20365,7 +21945,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/233855515153/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "232032230363",
@@ -20436,7 +22021,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/232032230363/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1650624368",
@@ -20495,7 +22085,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1650624368/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1263039938",
@@ -20588,7 +22183,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1263039938/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "8773767479",
@@ -20669,7 +22269,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/8773767479/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "107692914342",
@@ -20737,7 +22342,12 @@
      "title": "vk.ru/monstera.beauty"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "202724817175",
@@ -20797,7 +22407,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/202724817175/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "243045697269",
@@ -20843,7 +22458,12 @@
      "title": "vk.ru/varinamam"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "211638195630",
@@ -20909,7 +22529,12 @@
      "title": "vk.ru/id816702577"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "55007941725",
@@ -20959,7 +22584,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/55007941725/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "187352093549",
@@ -21041,7 +22671,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/187352093549/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "21598952128",
@@ -21113,7 +22748,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/21598952128/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "67893635274",
@@ -21186,7 +22826,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/67893635274/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "219906368056",
@@ -21233,7 +22878,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/219906368056/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "76920400028",
@@ -21316,7 +22966,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/76920400028/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1083512361",
@@ -21378,7 +23033,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1083512361/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1109890797",
@@ -21454,7 +23114,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1109890797/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "65170943421",
@@ -21514,7 +23179,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/65170943421/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "208809256996",
@@ -21562,7 +23232,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/208809256996/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "244761903399",
@@ -21608,7 +23283,12 @@
      "title": "@+79877727773"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "96008074016",
@@ -21690,7 +23370,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/96008074016/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "240769321672",
@@ -21761,7 +23446,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/240769321672/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "99038783866",
@@ -21816,7 +23506,12 @@
      "title": "vk.ru/nastroenie.cafe"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "123550902028",
@@ -21866,7 +23561,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/123550902028/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "145834434831",
@@ -21959,7 +23659,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/145834434831/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "30144693137",
@@ -22029,7 +23734,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/30144693137/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "4657370915",
@@ -22109,7 +23819,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/4657370915/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "227462467873",
@@ -22158,7 +23873,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/227462467873/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "90707953838",
@@ -22192,7 +23912,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/90707953838/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "90102081075",
@@ -22253,7 +23978,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/90102081075/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "8390790925",
@@ -22311,7 +24041,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/8390790925/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1018648759",
@@ -22372,7 +24107,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1018648759/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "104813672011",
@@ -22434,7 +24174,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/104813672011/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1004600957",
@@ -22469,7 +24214,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/1004600957/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "140991201441",
@@ -22500,7 +24250,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/140991201441/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "186127451715",
@@ -22571,7 +24326,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/186127451715/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "227734410164",
@@ -22629,7 +24389,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/227734410164/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "53438190662",
@@ -22710,7 +24475,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/53438190662/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1777899548",
@@ -22777,7 +24547,12 @@
      "title": "vk.ru/ameli_coffeebar"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1034608112",
@@ -22838,7 +24613,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1034608112/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "61568277001",
@@ -22874,7 +24654,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/61568277001/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "230206822289",
@@ -22945,7 +24730,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/230206822289/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1382070719",
@@ -22978,7 +24768,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1382070719/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1165905975",
@@ -23037,7 +24832,12 @@
      "title": "vk.ru/salonparikmaher"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "236147280935",
@@ -23098,7 +24898,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/236147280935/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "159027907474",
@@ -23160,7 +24965,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/159027907474/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1164421482",
@@ -23220,7 +25030,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1164421482/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "84708806337",
@@ -23295,7 +25110,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/84708806337/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "232256360356",
@@ -23324,7 +25144,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/232256360356/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "194208584511",
@@ -23372,7 +25197,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/194208584511/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "67802587309",
@@ -23420,7 +25250,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/67802587309/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "242538226960",
@@ -23490,7 +25325,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/242538226960/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "202618792125",
@@ -23572,7 +25412,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/202618792125/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "179638124752",
@@ -23633,7 +25478,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/179638124752/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1391167172",
@@ -23716,7 +25566,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1391167172/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "16160395708",
@@ -23784,7 +25639,12 @@
      "title": "vk.ru/symbol_coffee"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "103115884208",
@@ -23864,7 +25724,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/103115884208/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "186595954838",
@@ -23947,7 +25812,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/186595954838/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "179976968584",
@@ -24003,7 +25873,12 @@
      "title": "++79081331911"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "209886704159",
@@ -24073,7 +25948,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/209886704159/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "186390463370",
@@ -24133,7 +26013,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/186390463370/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "10427436988",
@@ -24180,7 +26065,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/10427436988/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "141761245657",
@@ -24249,7 +26139,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/141761245657/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "172527619240",
@@ -24339,7 +26234,12 @@
      "title": "vk.ru/manikur_club_36"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "188497870000",
@@ -24408,7 +26308,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/188497870000/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "16391449435",
@@ -24467,7 +26372,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/16391449435/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "123275655591",
@@ -24515,7 +26425,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/123275655591/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "18626164237",
@@ -24592,7 +26507,12 @@
      "title": "vk.ru/public183108476"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1270560407",
@@ -24676,7 +26596,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1270560407/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "229768296766",
@@ -24725,7 +26650,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/229768296766/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "137031561549",
@@ -24789,7 +26719,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/137031561549/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "35823670869",
@@ -24861,7 +26796,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/35823670869/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "226908405272",
@@ -24932,7 +26872,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/226908405272/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "105693506530",
@@ -25000,7 +26945,12 @@
      "title": "vk.ru/favoriteflowervrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "105918418957",
@@ -25035,7 +26985,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/105918418957/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1033180003",
@@ -25120,7 +27075,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1033180003/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "118819569012",
@@ -25190,7 +27150,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/118819569012/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "13258487479",
@@ -25250,7 +27215,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/13258487479/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "70420917234",
@@ -25297,7 +27267,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/70420917234/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "29754836523",
@@ -25356,7 +27331,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/29754836523/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "86902002077",
@@ -25405,7 +27385,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/86902002077/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "20985625495",
@@ -25466,7 +27451,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/20985625495/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "196803411519",
@@ -25499,7 +27489,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/196803411519/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "105990803223",
@@ -25570,7 +27565,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/105990803223/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "43608258141",
@@ -25641,7 +27641,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/43608258141/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "169081712141",
@@ -25691,7 +27696,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/169081712141/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "58634049732",
@@ -25751,7 +27761,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/58634049732/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "225165643805",
@@ -25856,7 +27871,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/225165643805/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "80224722767",
@@ -25911,7 +27931,12 @@
      "title": "max.ru/n960338.yclients.com"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "149876719071",
@@ -25990,7 +28015,12 @@
      "title": "max.ru/join/Eyzj6kYUp_Uz-msMtxJmVSZjR857qqeHob9Ol4bvvPU"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1361457700",
@@ -26061,7 +28091,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1361457700/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "42628549086",
@@ -26121,7 +28156,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/42628549086/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "197594307332",
@@ -26189,7 +28229,12 @@
      "title": "vk.ru/club220215463"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1022425584",
@@ -26247,7 +28292,12 @@
      "title": "vk.ru/goodcarwashvrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1711002719",
@@ -26330,7 +28380,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1711002719/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1713775878",
@@ -26401,7 +28456,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1713775878/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1017347029",
@@ -26433,7 +28493,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1017347029/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "74526461447",
@@ -26502,7 +28567,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/74526461447/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "128266326992",
@@ -26573,7 +28643,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/128266326992/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "98884450967",
@@ -26608,7 +28683,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/98884450967/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "78576100795",
@@ -26668,7 +28748,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/78576100795/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "37071889168",
@@ -26739,7 +28824,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/37071889168/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1374640180",
@@ -26810,7 +28900,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1374640180/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "57618171684",
@@ -26870,7 +28965,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/57618171684/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "91461921966",
@@ -26916,7 +29016,12 @@
      "title": "vk.ru/fotomania_vrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "225585600390",
@@ -26975,7 +29080,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/225585600390/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1055611691",
@@ -27051,7 +29161,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1055611691/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "10294620321",
@@ -27121,7 +29236,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/10294620321/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1715625868",
@@ -27193,7 +29313,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1715625868/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "111083433516",
@@ -27229,7 +29354,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/111083433516/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "36299839002",
@@ -27290,7 +29420,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/36299839002/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1383730866",
@@ -27363,7 +29498,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1383730866/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "209274887045",
@@ -27395,7 +29535,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/209274887045/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "158630900345",
@@ -27440,7 +29585,12 @@
      "title": "vk.ru/my_anechka"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "138481987567",
@@ -27535,7 +29685,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/138481987567/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "240296137849",
@@ -27581,7 +29736,12 @@
      "title": "vk.ru/sixthsensecoffee"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "67909679909",
@@ -27661,7 +29821,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/67909679909/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "219458481186",
@@ -27719,7 +29884,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/219458481186/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "140354975128",
@@ -27800,7 +29970,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/140354975128/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "44029244056",
@@ -27868,7 +30043,12 @@
      "title": "vk.ru/lion__vrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "226618541546",
@@ -27938,7 +30118,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/226618541546/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "232712034339",
@@ -28006,7 +30191,12 @@
      "title": "max.ru/89009515939"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "87758689158",
@@ -28088,7 +30278,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/87758689158/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "79244114979",
@@ -28135,7 +30330,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/79244114979/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "135554831640",
@@ -28215,7 +30415,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/135554831640/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "209397413383",
@@ -28275,7 +30480,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/209397413383/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1049635506",
@@ -28349,7 +30559,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1049635506/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "33102715559",
@@ -28408,7 +30623,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/33102715559/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "112894151053",
@@ -28457,7 +30677,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/112894151053/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "179623978860",
@@ -28506,7 +30731,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/179623978860/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "89822489956",
@@ -28578,7 +30808,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/89822489956/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1240442290",
@@ -28612,7 +30847,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/1240442290/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1115356002",
@@ -28661,7 +30901,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1115356002/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "21816016130",
@@ -28698,7 +30943,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/21816016130/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "139945435391",
@@ -28791,7 +31041,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/139945435391/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1337803852",
@@ -28863,7 +31118,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1337803852/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1270484125",
@@ -28934,7 +31194,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1270484125/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "103023071306",
@@ -28970,7 +31235,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/103023071306/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1069920512",
@@ -29041,7 +31311,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1069920512/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "29715484064",
@@ -29085,7 +31360,12 @@
      "title": "vk.ru/bystrostrizhka"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "58782549716",
@@ -29165,7 +31445,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/58782549716/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1544967058",
@@ -29201,7 +31486,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/1544967058/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "113561297758",
@@ -29273,7 +31563,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/113561297758/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "95769607663",
@@ -29376,7 +31671,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/95769607663/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "25760961763",
@@ -29434,7 +31734,12 @@
      "title": "+9031977307"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "163896861172",
@@ -29508,7 +31813,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/163896861172/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "72023464574",
@@ -29564,7 +31874,12 @@
      "title": "vk.ru/pauza_na_coffee"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "21956244869",
@@ -29641,7 +31956,12 @@
      "title": "max.ru/channel_marina_pro_permanent"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "71484197451",
@@ -29711,7 +32031,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/71484197451/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "234508220354",
@@ -29779,7 +32104,12 @@
      "title": "vk.ru/larina_ekaterinaa"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1739622172",
@@ -29872,7 +32202,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1739622172/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "79894488557",
@@ -29966,7 +32301,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/79894488557/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "123788057652",
@@ -30061,7 +32401,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/123788057652/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "205260469000",
@@ -30144,7 +32489,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/205260469000/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "24955448506",
@@ -30190,7 +32540,12 @@
      "title": "vk.ru/clubigrokof"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "174639519831",
@@ -30227,7 +32582,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/174639519831/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "210919832929",
@@ -30297,7 +32657,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/210919832929/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "159108266782",
@@ -30379,7 +32744,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/159108266782/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "204113343614",
@@ -30438,7 +32808,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/204113343614/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "148634087093",
@@ -30516,7 +32891,12 @@
      "title": "vk.ru/akademiakidsvrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1217341117",
@@ -30588,7 +32968,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1217341117/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1129804904",
@@ -30659,7 +33044,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1129804904/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "139626779599",
@@ -30742,7 +33132,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/139626779599/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "55119917726",
@@ -30811,7 +33206,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/55119917726/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1048993642",
@@ -30843,7 +33243,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1048993642/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "152117108596",
@@ -30911,7 +33316,12 @@
      "title": "vk.ru/coffee_mood_vrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "163793708965",
@@ -30969,7 +33379,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/163793708965/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "199941596753",
@@ -31028,7 +33443,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/199941596753/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "133165984199",
@@ -31088,7 +33508,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/133165984199/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1077233098",
@@ -31123,7 +33548,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/1077233098/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "116461789269",
@@ -31181,7 +33611,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/116461789269/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "91518319845",
@@ -31216,7 +33651,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/91518319845/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "70377253504",
@@ -31251,7 +33691,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/70377253504/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1350584554",
@@ -31322,7 +33767,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1350584554/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "231594542657",
@@ -31370,7 +33820,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/231594542657/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "113400817308",
@@ -31415,7 +33870,12 @@
      "title": "vk.ru/jbstudio.photo"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "64995614768",
@@ -31510,7 +33970,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/64995614768/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "9769529397",
@@ -31590,7 +34055,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/9769529397/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1688799796",
@@ -31706,7 +34176,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1688799796/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "159477112489",
@@ -31761,7 +34236,12 @@
      "title": "max.ru/89507594984"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "46653534197",
@@ -31810,7 +34290,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/46653534197/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "30666273997",
@@ -31858,7 +34343,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/30666273997/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "237550625537",
@@ -31894,7 +34384,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/237550625537/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "148579662235",
@@ -31952,7 +34447,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/148579662235/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "99395034562",
@@ -31998,7 +34498,12 @@
      "title": "vk.ru/club215892486"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "14825222044",
@@ -32070,7 +34575,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/14825222044/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1034707415",
@@ -32161,7 +34671,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1034707415/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1133216244",
@@ -32257,7 +34772,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1133216244/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "117859586796",
@@ -32352,7 +34872,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/117859586796/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1034702467",
@@ -32401,7 +34926,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1034702467/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1042319940",
@@ -32450,7 +34980,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1042319940/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "56695194235",
@@ -32510,7 +35045,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/56695194235/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1222074449",
@@ -32571,7 +35111,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1222074449/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "94184997032",
@@ -32602,7 +35147,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/94184997032/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1767787389",
@@ -32647,7 +35197,12 @@
      "title": "vk.ru/bonjour_vrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "64803253424",
@@ -32706,7 +35261,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/64803253424/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "221781610214",
@@ -32756,7 +35316,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/221781610214/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "130201005661",
@@ -32804,7 +35369,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/130201005661/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "215922556577",
@@ -32886,7 +35456,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/215922556577/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "73554446749",
@@ -32969,7 +35544,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/73554446749/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "107851451386",
@@ -33004,7 +35584,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/107851451386/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "23460845527",
@@ -33087,7 +35672,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/23460845527/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "110301827208",
@@ -33159,7 +35749,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/110301827208/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "106156867726",
@@ -33230,7 +35825,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/106156867726/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "33249990158",
@@ -33301,7 +35901,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/33249990158/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "202971677969",
@@ -33348,7 +35953,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/202971677969/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "104234377711",
@@ -33405,7 +36015,12 @@
      "title": "vk.ru/club220034420"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "29549433202",
@@ -33477,7 +36092,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/29549433202/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "52999477912",
@@ -33527,7 +36147,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/52999477912/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "26093491498",
@@ -33566,7 +36191,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/26093491498/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "120870236587",
@@ -33625,7 +36255,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/120870236587/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "131530759987",
@@ -33707,7 +36342,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/131530759987/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1325902418",
@@ -33754,7 +36394,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1325902418/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "46880496332",
@@ -33822,7 +36467,12 @@
      "title": "vk.ru/if_today_vrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "57737523284",
@@ -33867,7 +36517,12 @@
      "title": "vk.ru/club129750852"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "52156451621",
@@ -33926,7 +36581,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/52156451621/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1268044826",
@@ -34011,7 +36671,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1268044826/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "152191903979",
@@ -34056,7 +36721,12 @@
      "title": "+79081373435"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "232785695818",
@@ -34117,7 +36787,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/232785695818/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "219776630547",
@@ -34199,7 +36874,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/219776630547/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1237543886",
@@ -34270,7 +36950,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1237543886/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "192946031827",
@@ -34319,7 +37004,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/192946031827/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "152506692087",
@@ -34370,7 +37060,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/152506692087/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "223040889557",
@@ -34431,7 +37126,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/223040889557/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1205598815",
@@ -34503,7 +37203,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1205598815/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "36307701278",
@@ -34553,7 +37258,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/36307701278/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "53013721590",
@@ -34636,7 +37346,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/53013721590/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1142034352",
@@ -34708,7 +37423,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1142034352/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "12820044624",
@@ -34802,7 +37522,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/12820044624/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "105749469445",
@@ -34836,7 +37561,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/105749469445/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "82724834987",
@@ -34896,7 +37626,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/82724834987/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "164332041024",
@@ -34956,7 +37691,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/164332041024/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "107885470073",
@@ -35015,7 +37755,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/107885470073/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1133529790",
@@ -35085,7 +37830,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1133529790/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "66721845899",
@@ -35143,7 +37893,12 @@
      "title": "vk.ru/lisa___vrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "120236051063",
@@ -35247,7 +38002,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/120236051063/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "99600362657",
@@ -35307,7 +38067,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/99600362657/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "102369500170",
@@ -35432,7 +38197,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/102369500170/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "97342024699",
@@ -35503,7 +38273,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/97342024699/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1382089385",
@@ -35550,7 +38325,12 @@
      "title": "vk.ru/voilru"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "75847926936",
@@ -35633,7 +38413,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/75847926936/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "244319224143",
@@ -35693,7 +38478,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/244319224143/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "122704045286",
@@ -35753,7 +38543,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/122704045286/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "11120718824",
@@ -35811,7 +38606,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/11120718824/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "214290537623",
@@ -35882,7 +38682,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/214290537623/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "216070460242",
@@ -35942,7 +38747,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/216070460242/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "60212506023",
@@ -35991,7 +38801,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/60212506023/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1401415798",
@@ -36024,7 +38839,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1401415798/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1399030141",
@@ -36116,7 +38936,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1399030141/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "101246794164",
@@ -36147,7 +38972,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/101246794164/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "11376953428",
@@ -36180,7 +39010,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/11376953428/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "150136271138",
@@ -36238,7 +39073,12 @@
      "title": "vk.ru/epicur_beauty"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "128497502698",
@@ -36306,7 +39146,12 @@
      "title": "vk.ru/muse_photostudio"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1090891691",
@@ -36355,7 +39200,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1090891691/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "90582273459",
@@ -36458,7 +39308,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/90582273459/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "227086737296",
@@ -36540,7 +39395,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/227086737296/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "190637729883",
@@ -36586,7 +39446,12 @@
      "title": "@darisladost"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1094241890",
@@ -36648,7 +39513,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1094241890/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "142460307475",
@@ -36719,7 +39589,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/142460307475/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "219164478678",
@@ -36798,7 +39673,12 @@
      "title": "max.ru/id366516863583_biz"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "31922575750",
@@ -36900,7 +39780,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/31922575750/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "139751822508",
@@ -36968,7 +39853,12 @@
      "title": "vk.ru/confettivrn36"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "112440872481",
@@ -37039,7 +39929,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/112440872481/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "176453141101",
@@ -37109,7 +40004,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/176453141101/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "104280464737",
@@ -37158,7 +40058,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/104280464737/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "6511557640",
@@ -37241,7 +40146,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/6511557640/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "60782772582",
@@ -37270,7 +40180,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/60782772582/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "211099006806",
@@ -37305,7 +40220,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/211099006806/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "146080456759",
@@ -37355,7 +40275,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/146080456759/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "212737772945",
@@ -37414,7 +40339,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/212737772945/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "26029990611",
@@ -37474,7 +40404,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/26029990611/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "133855139487",
@@ -37520,7 +40455,12 @@
      "title": "@plyushka36"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1716236492",
@@ -37609,7 +40549,12 @@
      "title": "vk.ru/dvorec_vrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "221281266153",
@@ -37654,7 +40599,12 @@
      "title": "vk.ru/happybaby.detsalon"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "67687802051",
@@ -37724,7 +40674,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/67687802051/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "51102849159",
@@ -37807,7 +40762,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/51102849159/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "93892437974",
@@ -37874,7 +40834,12 @@
      "title": "max.ru/89529517118"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1362433590",
@@ -37910,7 +40875,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/1362433590/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1194149190",
@@ -37970,7 +40940,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1194149190/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "207781451819",
@@ -38039,7 +41014,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/207781451819/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1867598410",
@@ -38096,7 +41076,12 @@
      "title": "vk.ru/club124177652"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "244668865859",
@@ -38140,7 +41125,12 @@
      "title": "vk.ru/es.nails.studio"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "114127957030",
@@ -38178,7 +41168,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/114127957030/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "206068451797",
@@ -38248,7 +41243,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/206068451797/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "148356284067",
@@ -38326,7 +41326,12 @@
      "title": "max.ru/u/f9LHodD0cOKFuEkoztg0VW3JALIW32hQc8zakqn_tZpMlHqRi3-3SNopokw"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "120637780083",
@@ -38397,7 +41402,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/120637780083/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "42146756224",
@@ -38468,7 +41478,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/42146756224/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "220499375873",
@@ -38525,7 +41540,12 @@
      "title": "@BavarecAuto"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1692615867",
@@ -38558,7 +41578,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1692615867/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "75078683556",
@@ -38635,7 +41660,12 @@
      "title": "vk.ru/hhflowers2013"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1062209326",
@@ -38670,7 +41700,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/1062209326/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "43897424354",
@@ -38717,7 +41752,12 @@
      "title": "vk.ru/beriyoga"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "134925813227",
@@ -38778,7 +41818,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/134925813227/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1264115514",
@@ -38839,7 +41884,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1264115514/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1029794067",
@@ -38912,7 +41962,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1029794067/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "221094943085",
@@ -38956,7 +42011,12 @@
      "title": "@lagom_voronezh"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "192859266760",
@@ -39022,7 +42082,12 @@
      "title": "vk.ru/tam.foto"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "182934149228",
@@ -39093,7 +42158,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/182934149228/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "139977678003",
@@ -39151,7 +42221,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/139977678003/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "142314795572",
@@ -39219,7 +42294,12 @@
      "title": "vk.ru/market-211315025"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1154698283",
@@ -39301,7 +42381,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1154698283/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1020980402",
@@ -39338,7 +42423,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/1020980402/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "110810901328",
@@ -39384,7 +42474,12 @@
      "title": "vk.ru/club226230500"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "139337385592",
@@ -39432,7 +42527,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/139337385592/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "216399049705",
@@ -39479,7 +42579,12 @@
      "title": "vk.ru/mastakvrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1382615261",
@@ -39542,7 +42647,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1382615261/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "59107610085",
@@ -39621,7 +42731,12 @@
      "title": "max.ru/u/f9LHodD0cOKtFNiu1OezHvSYX9hbJ4ege2eUXxeeuNp04SYWv7FO7iFYkk8"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "236105611924",
@@ -39700,7 +42815,12 @@
      "title": "vk.ru/sensorymove"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "36391236356",
@@ -39745,7 +42865,12 @@
      "title": "vk.ru/rumyanaya_korochka_vrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "140858515296",
@@ -39805,7 +42930,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/140858515296/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1050605681",
@@ -39854,7 +42984,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1050605681/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1779394028",
@@ -39901,7 +43036,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1779394028/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "51121657905",
@@ -39936,7 +43076,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/51121657905/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "50563356065",
@@ -39996,7 +43141,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/50563356065/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "100672143862",
@@ -40053,7 +43203,12 @@
      "title": "vk.ru/yogaoasis"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "21908009081",
@@ -40123,7 +43278,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/21908009081/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "205880731492",
@@ -40175,7 +43335,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/205880731492/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "231438626213",
@@ -40230,7 +43395,12 @@
      "title": "vk.ru/yana_si_lash"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "184380809043",
@@ -40290,7 +43460,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/184380809043/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "242295935430",
@@ -40372,7 +43547,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/242295935430/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "232572655959",
@@ -40421,7 +43601,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/232572655959/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "143581155705",
@@ -40479,7 +43664,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/143581155705/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "122188725827",
@@ -40525,7 +43715,12 @@
      "title": "vk.ru/smartfox_vrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "52815713613",
@@ -40571,7 +43766,12 @@
      "title": "vk.ru/id747414056"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "16205984698",
@@ -40650,7 +43850,12 @@
      "title": "vk.ru/artlavkavrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "100041961175",
@@ -40699,7 +43904,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/100041961175/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1675161157",
@@ -40770,7 +43980,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1675161157/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "108654474893",
@@ -40847,7 +44062,12 @@
      "title": "max.ru/+79507166689"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "169095618791",
@@ -40903,7 +44123,12 @@
      "title": "+79102843678"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1143610361",
@@ -40958,7 +44183,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1143610361/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "103285040520",
@@ -41004,7 +44234,12 @@
      "title": "@eleftheria_vrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "216545662615",
@@ -41064,7 +44299,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/216545662615/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "88310254451",
@@ -41113,7 +44353,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/88310254451/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1134768720",
@@ -41171,7 +44416,12 @@
      "title": "vk.ru/amitalsemiluki"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "163612866853",
@@ -41229,7 +44479,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/163612866853/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "209427441425",
@@ -41289,7 +44544,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/209427441425/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "108886661364",
@@ -41371,7 +44631,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/108886661364/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "106336834962",
@@ -41417,7 +44682,12 @@
      "title": "vk.ru/hlebinetolko"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1118814824",
@@ -41478,7 +44748,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1118814824/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1363725797",
@@ -41560,7 +44835,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1363725797/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "21876717263",
@@ -41632,7 +44912,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/21876717263/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "136105529501",
@@ -41694,7 +44979,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/136105529501/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1122688952",
@@ -41742,7 +45032,12 @@
      "title": "vk.ru/littlefamilystudio36"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "160251259841",
@@ -41799,7 +45094,12 @@
      "title": "@savoiardivrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "52179099325",
@@ -41833,7 +45133,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/52179099325/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "61886721382",
@@ -41894,7 +45199,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/61886721382/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1694295391",
@@ -41966,7 +45276,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1694295391/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1051860258",
@@ -42003,7 +45318,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/1051860258/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "52795925940",
@@ -42063,7 +45383,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/52795925940/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "49059243426",
@@ -42112,7 +45437,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/49059243426/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "151157809900",
@@ -42158,7 +45488,12 @@
      "title": "vk.ru/outlookphotostudio"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "123507400354",
@@ -42225,7 +45560,12 @@
      "title": "vk.ru/nedosekina_brows"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "19138614695",
@@ -42269,7 +45609,12 @@
      "title": "vk.ru/lesnykhsalon"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "134412114579",
@@ -42326,7 +45671,12 @@
      "title": "vk.ru/bakerbob"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "162299951301",
@@ -42391,7 +45741,12 @@
      "title": "vk.ru/atomphotostudio"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "174952083088",
@@ -42460,7 +45815,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/174952083088/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "18617630642",
@@ -42527,7 +45887,12 @@
      "title": "max.ru/+79193870199"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "47965731427",
@@ -42620,7 +45985,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/47965731427/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1064420409",
@@ -42673,7 +46043,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1064420409/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "145109124250",
@@ -42752,7 +46127,12 @@
      "title": "vk.ru/remontobuvivrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1809056058",
@@ -42824,7 +46204,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1809056058/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1311960916",
@@ -42895,7 +46280,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1311960916/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "208063774444",
@@ -42928,7 +46318,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/208063774444/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "159647649869",
@@ -42974,7 +46369,12 @@
      "title": "vk.ru/surpris124"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1205675118",
@@ -43035,7 +46435,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1205675118/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "18232869421",
@@ -43118,7 +46523,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/18232869421/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "133980827024",
@@ -43151,7 +46561,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/133980827024/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "34234642814",
@@ -43186,7 +46601,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/34234642814/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1048367224",
@@ -43244,7 +46664,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1048367224/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "193740449803",
@@ -43316,7 +46741,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/193740449803/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "130028764933",
@@ -43395,7 +46825,12 @@
      "title": "vk.ru/evaflowerbar"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "233071162553",
@@ -43441,7 +46876,12 @@
      "title": "vk.ru/tartaletka_voronezh"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1313110918",
@@ -43492,7 +46932,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1313110918/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1111842744",
@@ -43524,7 +46969,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1111842744/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "118522585215",
@@ -43601,7 +47051,12 @@
      "title": "max.ru/+79515474031"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "235106850783",
@@ -43632,7 +47087,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/235106850783/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "10359163187",
@@ -43692,7 +47152,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/10359163187/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1158730008",
@@ -43741,7 +47206,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1158730008/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1403355830",
@@ -43773,7 +47243,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1403355830/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "106333527106",
@@ -43823,7 +47298,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/106333527106/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "51184287192",
@@ -43895,7 +47375,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/51184287192/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "156197978204",
@@ -43928,7 +47413,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/156197978204/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "171159841838",
@@ -43988,7 +47478,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/171159841838/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "205579206069",
@@ -44036,7 +47531,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/205579206069/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "64294567905",
@@ -44106,7 +47606,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/64294567905/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "124623683497",
@@ -44166,7 +47671,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/124623683497/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "106729799008",
@@ -44210,7 +47720,12 @@
      "title": "vk.ru/dom_hleba_voronezh"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "6409245230",
@@ -44256,7 +47771,12 @@
      "title": "vk.ru/hlebzavod48"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "6238571921",
@@ -44327,7 +47847,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/6238571921/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "146765736463",
@@ -44386,7 +47911,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/146765736463/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "211087852590",
@@ -44417,7 +47947,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/211087852590/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "79544174367",
@@ -44500,7 +48035,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/79544174367/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "217945786265",
@@ -44560,7 +48100,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/217945786265/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1725818800",
@@ -44605,7 +48150,12 @@
      "title": "+79204170996"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "173916224347",
@@ -44687,7 +48237,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/173916224347/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1314092232",
@@ -44718,7 +48273,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1314092232/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "226629910758",
@@ -44766,7 +48326,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/226629910758/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "85984647801",
@@ -44811,7 +48376,12 @@
      "title": "@trawkaveg"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "169891927023",
@@ -44878,7 +48448,12 @@
      "title": "vk.ru/zhdanova1997"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "49704549285",
@@ -44936,7 +48511,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/49704549285/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "167411630557",
@@ -44973,7 +48553,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/167411630557/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "166978158460",
@@ -45018,7 +48603,12 @@
      "title": "vk.ru/myplace_studio"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "106789125569",
@@ -45088,7 +48678,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/106789125569/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "86291156466",
@@ -45161,7 +48756,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/86291156466/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "78100773128",
@@ -45197,7 +48797,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/78100773128/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "62532758894",
@@ -45244,7 +48849,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/62532758894/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1345145036",
@@ -45315,7 +48925,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1345145036/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "228629673915",
@@ -45371,7 +48986,12 @@
      "title": "vk.ru/melovacake"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "155533812826",
@@ -45444,7 +49064,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/155533812826/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "20164243402",
@@ -45493,7 +49118,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/20164243402/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "7916074662",
@@ -45548,7 +49178,12 @@
      "title": "vk.ru/fly_yoga_federation"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "237583124594",
@@ -45596,7 +49231,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/237583124594/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "87655906852",
@@ -45640,7 +49280,12 @@
      "title": "+79805583286"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "154321531134",
@@ -45711,7 +49356,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/154321531134/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1032923204",
@@ -45745,7 +49395,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/1032923204/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "198224436545",
@@ -45790,7 +49445,12 @@
      "title": "vk.ru/pretty_gift36"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1173947617",
@@ -45848,7 +49508,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1173947617/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "154624131669",
@@ -45920,7 +49585,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/154624131669/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "144156566258",
@@ -45990,7 +49660,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/144156566258/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1066029282",
@@ -46024,7 +49699,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1066029282/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "194600998165",
@@ -46073,7 +49753,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/194600998165/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "228741057107",
@@ -46105,7 +49790,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/228741057107/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "220099118942",
@@ -46141,7 +49831,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/220099118942/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "60868954962",
@@ -46177,7 +49872,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/60868954962/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "135581746917",
@@ -46207,7 +49907,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/135581746917/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "197335882559",
@@ -46274,7 +49979,12 @@
      "title": "vk.ru/market-212785300"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "233136006511",
@@ -46309,7 +50019,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/233136006511/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "237812991115",
@@ -46366,7 +50081,12 @@
      "title": "+79204501033"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "4251703655",
@@ -46425,7 +50145,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/4251703655/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "38286634097",
@@ -46460,7 +50185,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/38286634097/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "126779908505",
@@ -46520,7 +50250,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/126779908505/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "221320779110",
@@ -46567,7 +50302,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/221320779110/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "159891543403",
@@ -46605,7 +50345,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/159891543403/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "30099145305",
@@ -46700,7 +50445,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/30099145305/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "23857339560",
@@ -46732,7 +50482,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/23857339560/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "121846398538",
@@ -46766,7 +50521,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/121846398538/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "132825642352",
@@ -46813,7 +50573,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/132825642352/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1050804116",
@@ -46846,7 +50611,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1050804116/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "51118047145",
@@ -46879,7 +50649,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/51118047145/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "220572770514",
@@ -46925,7 +50700,12 @@
      "title": "vk.ru/hlebzavod48"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "81192626872",
@@ -46960,7 +50740,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/81192626872/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "110954555392",
@@ -47005,7 +50790,12 @@
      "title": "vk.ru/public183164355"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "39892441767",
@@ -47065,7 +50855,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/39892441767/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1055470376",
@@ -47135,7 +50930,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1055470376/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "170987469260",
@@ -47168,7 +50968,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/170987469260/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1299315483",
@@ -47199,7 +51004,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1299315483/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1015118788",
@@ -47233,7 +51043,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1015118788/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "215740053082",
@@ -47279,7 +51094,12 @@
      "title": "vk.ru/ctap6iekhnrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "77608339166",
@@ -47361,7 +51181,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/77608339166/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "88003854053",
@@ -47393,7 +51218,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/88003854053/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "12637252321",
@@ -47442,7 +51272,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/12637252321/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "80761567933",
@@ -47488,7 +51323,12 @@
      "title": "vk.ru/hlebzavod48"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "201175154537",
@@ -47524,7 +51364,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/201175154537/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "37791713070",
@@ -47583,7 +51428,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/37791713070/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "42778995732",
@@ -47628,7 +51478,12 @@
      "title": "vk.ru/club229250441"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "111342988613",
@@ -47687,7 +51542,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/111342988613/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "50344334022",
@@ -47724,7 +51584,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/50344334022/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1784350601",
@@ -47768,7 +51633,12 @@
      "title": "vk.ru/tek_centr"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1753701545",
@@ -47826,7 +51696,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1753701545/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "14212391964",
@@ -47872,7 +51747,12 @@
      "title": "vk.ru/remont_obyv_vrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1802579606",
@@ -47905,7 +51785,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1802579606/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1557401271",
@@ -47952,7 +51837,12 @@
      "title": "vk.ru/yogivrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "131589774289",
@@ -48001,7 +51891,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/131589774289/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1289553019",
@@ -48047,7 +51942,12 @@
      "title": "vk.ru/zaykavrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "129427007389",
@@ -48106,7 +52006,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/129427007389/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "203525716970",
@@ -48135,7 +52040,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/203525716970/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "4173217738",
@@ -48167,7 +52077,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/4173217738/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1121089632",
@@ -48592,7 +52507,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/1121089632/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "123404791065",
@@ -48653,7 +52573,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/123404791065/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "213115745588",
@@ -48697,7 +52622,12 @@
      "title": "@resnichki_voronezh"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "141199701921",
@@ -48728,7 +52658,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/141199701921/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "198544542497",
@@ -48799,7 +52734,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/198544542497/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "112657045681",
@@ -48836,7 +52776,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/112657045681/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "75713461242",
@@ -48870,7 +52815,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/75713461242/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "81977834399",
@@ -48958,7 +52908,12 @@
      "title": "vk.ru/dessert_vrn"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "162267803987",
@@ -49038,7 +52993,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/162267803987/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "244051457644",
@@ -49074,7 +53034,12 @@
    ],
    "contacts": [],
    "yandex": "https://yandex.ru/maps/org/244051457644/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "183867041052",
@@ -49145,7 +53110,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/183867041052/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "1719908033",
@@ -49176,7 +53146,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/1719908033/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "174420160341",
@@ -49260,7 +53235,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/174420160341/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "203525281564",
@@ -49320,7 +53300,12 @@
     }
    ],
    "yandex": "https://yandex.ru/maps/org/203525281564/",
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "59396376753",
@@ -49364,7 +53349,12 @@
      "title": "vk.ru/club239324311"
     }
    ],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   },
   {
    "id": "127519679458",
@@ -49397,7 +53387,12 @@
    "site": "",
    "yandex": "https://yandex.ru/maps/org/127519679458/",
    "contacts": [],
-   "email": ""
+   "email": "",
+   "sources": [
+    "yandex"
+   ],
+   "sources_count": 1,
+   "verified": false
   }
  ]
 }

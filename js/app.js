@@ -171,7 +171,9 @@
     var done = isSent(x) ? ' on' : '';
     var site = x.has_site ? ' lead-site' : '';
     var tagText = x.has_site ? 'сайт есть' : (x.social_only ? 'только соцсеть' : 'нет сайта');
+    if ((x.sources_count || 1) > 1) tagText = '✓ ' + x.sources_count + ' источника';
     var tagClass = x.has_site ? ' tag-site' : (x.social_only ? ' tag-social' : '');
+    if ((x.sources_count || 1) > 1) tagClass = ' tag-verified';
 
     return '<article class="lead' + done + site + '" data-id="' + esc(x.id) + '">' +
       '<div class="lead-top"><h3>' + esc(x.name) + '</h3><span class="tag' + tagClass + '">' + tagText + '</span></div>' +
