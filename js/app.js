@@ -4,7 +4,7 @@
 
   var PAGE = 48;
   var DATA = 'data/';
-  var state = { items: [], shown: PAGE, cat: 'all', city: '', manifest: [], filter: 'all', site: 'no', query: '' };
+  var state = { items: [], shown: PAGE, cat: 'all', city: '', manifest: [], filter: 'all', site: 'no', query: '', sortField: 'reviews', sortDir: 'desc' };
   var SENT_KEY = 'leads:sent';
   var PAGE = 48;
 
@@ -111,15 +111,20 @@
       if (state.filter === 'sent') return isSent(x);
       return true;
     });
-    var sort = el('sort').value;
+    var field = state.sortField;
+    var dir = state.sortDir === 'asc' ? 1 : -1;
     list.sort(function (a, b) {
-      if (sort === 'name') return a.name.localeCompare(b.name, 'ru');
-      if (sort === 'category') {
-        return ((a.categories || [])[0] || '').localeCompare((b.categories || [])[0] || '', 'ru') ||
+      var r = 0;
+      if (field === 'name') r = a.name.localeCompare(b.name, 'ru');
+      else if (field === 'category') {
+        r = ((a.categories || [])[0] || '').localeCompare((b.categories || [])[0] || '', 'ru') ||
           a.name.localeCompare(b.name, 'ru');
       }
-      if (sort === 'rating') return (b.rating || 0) - (a.rating || 0) || (b.reviews || 0) - (a.reviews || 0);
-      return (b.reviews || 0) - (a.reviews || 0) || (b.rating || 0) - (a.rating || 0);
+      else if (field === 'rating') r = (a.rating || 0) - (b.rating || 0) || (a.reviews || 0) - (b.reviews || 0);
+      else if (field === 'phone') r = Number(!!(a.phones && a.phones.length)) - Number(!!(b.phones && b.phones.length));
+      else r = (a.reviews || 0) - (b.reviews || 0) || (a.rating || 0) - (b.rating || 0);
+      if (!r && field !== 'name') r = a.name.localeCompare(b.name, 'ru');
+      return r * dir;
     });
     return list;
   }
@@ -192,6 +197,8 @@
     el('s-phone').textContent = list.filter(function (x) { return x.phones && x.phones.length; }).length;
     var sentEl = el('s-sent') || el('s-cats');
     if (sentEl) sentEl.textContent = list.filter(isSent).length;
+    var fc = el('f-count');
+    if (fc) fc.textContent = String((state.site !== 'all' ? 1 : 0) + (state.filter !== 'all' ? 1 : 0) + (state.cat !== 'all' ? 1 : 0) + (state.query ? 1 : 0));
     var found = el('found');
     if (found) found.textContent = list.length + ' ' + plural(list.length, ['место','места','мест']);
 
@@ -286,6 +293,7 @@
       }
       renderFilters();
       render();
+      closeSide();
       window.history.replaceState(null, '', '?city=' + encodeURIComponent(city.slug));
     }).catch(function (err) {
       showError('Не получилось загрузить файл города: ' + err.message);
@@ -340,10 +348,48 @@
     render();
   });
 
-  el('sort').addEventListener('change', function () {
+  var sortField = el('sort-field');
+  if (sortField) sortField.addEventListener('change', function () {
+    state.sortField = sortField.value;
     state.shown = PAGE;
     render();
   });
+
+  var sortDir = el('sort-dir');
+  function paintDir() {
+    if (!sortDir) return;
+    var asc = state.sortDir === 'asc';
+    sortDir.textContent = asc ? '↑' : '↓';
+    sortDir.setAttribute('aria-label', asc ? 'По возрастанию' : 'По убыванию');
+    sortDir.title = asc ? 'По возрастанию' : 'По убыванию';
+  }
+  if (sortDir) sortDir.addEventListener('click', function () {
+    state.sortDir = state.sortDir === 'asc' ? 'desc' : 'asc';
+    paintDir();
+    state.shown = PAGE;
+    render();
+  });
+  paintDir();
+
+  /* мобильные фильтры */
+  var side = el('side');
+  var scrim = el('scrim');
+  var ft = el('filters-toggle');
+  function closeSide() {
+    if (!side) return;
+    side.classList.remove('open');
+    if (scrim) scrim.hidden = true;
+    if (ft) ft.setAttribute('aria-expanded', 'false');
+  }
+  if (ft && side) ft.addEventListener('click', function () {
+    var open = side.classList.toggle('open');
+    if (scrim) scrim.hidden = !open;
+    ft.setAttribute('aria-expanded', String(open));
+  });
+  if (scrim) scrim.addEventListener('click', closeSide);
+  var sideClose = el('side-close');
+  if (sideClose) sideClose.addEventListener('click', closeSide);
+  window.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeSide(); });
 
   el('filters').addEventListener('click', function (ev) {
     var chip = ev.target.closest('.chip');

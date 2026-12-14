@@ -27,7 +27,9 @@
 </header>
 
 <main class="wrap app">
-  <aside class="side">
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="side" id="side">
+    <button class="side-close" id="side-close" aria-label="Закрыть фильтры">× Закрыть</button>
     <div class="side-head">
       <p class="eyebrow">клиенты · база без сайта</p>
       <h1>Лиды <span class="hand">рядом</span></h1>
@@ -68,25 +70,26 @@
       <div class="filters filters-cat" id="filters"></div>
     </div>
 
-    <div class="side-block">
-      <p class="side-label">Сортировка</p>
-      <select id="sort" class="side-sort" aria-label="Сортировка">
-        <option value="reviews">Сначала с отзывами</option>
-        <option value="rating">Сначала с рейтингом</option>
-        <option value="name">По названию</option>
-        <option value="category">По категории</option>
-      </select>
-    </div>
-
     <p class="side-note">Данные из карточек Яндекс Карт. Сайт проверяется по домену: соцсети и taplink считаются как «без сайта».</p>
   </aside>
 
   <section class="content">
     <div class="content-bar">
+      <button class="filters-open" id="filters-toggle" aria-controls="side" aria-expanded="false">Фильтры <i id="f-count">0</i></button>
       <label class="field field-sm">
         <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         <input id="q" type="text" placeholder="Поиск по названию или адресу" autocomplete="off">
       </label>
+      <div class="sort-box">
+        <select id="sort-field" aria-label="Сортировать по">
+          <option value="reviews">Отзывы</option>
+          <option value="rating">Рейтинг</option>
+          <option value="name">Название</option>
+          <option value="category">Категория</option>
+          <option value="phone">Телефон</option>
+        </select>
+        <button class="sort-dir" id="sort-dir" aria-label="Направление сортировки" title="По убыванию">↓</button>
+      </div>
       <p class="found" id="found">0 мест</p>
     </div>
     <div class="results" id="results"></div>
